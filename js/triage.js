@@ -91,17 +91,17 @@ function initTriageWizard() {
     // Base de Conhecimento Jurídico e Documental por Tipo de Demanda
     const caseKnowledgeBase = {
         'negativa-cirurgia-exame': {
-            viabilityBadge: '🟢 Alta Viabilidade • Tutela de Urgência (Liminar)',
-            viabilityText: 'A negativa de cobertura para cirurgias, CTI/UTI, próteses ou exames urgentes é abusiva perante a jurisprudência dominante, o Art. 300 do CPC e a Lei 14.454/22. Havendo relatório médico justificando a urgência e risco de dano irreparável, é plenamente cabível pedido de medida liminar (inclusive em plantão judiciário).',
+            viabilityBadge: 'Tutela de Urgência (Liminar)',
+            viabilityText: 'A negativa de cobertura para cirurgias, leitos de CTI/UTI, próteses ou exames essenciais pode ser submetida à apreciação do Poder Judiciário com fundamento no Art. 300 do CPC e na Lei 14.454/22. Havendo relatório médico detalhado justificando a urgência do procedimento, avalia-se a viabilidade do pedido de medida liminar.',
             documents: [
                 'Laudo/Relatório médico detalhado com CID, histórico clínico e justificativa expressa de urgência;',
-                'Comprovante de negativa formal da operadora de saúde (e-mail, carta de recusa ou número de protocolo com gravação);',
+                'Comprovante de negativa formal da operadora de saúde (e-mail, carta de recusa ou número de protocolo);',
                 'Carteirinha do convênio e comprovantes de pagamento das últimas 3 mensalidades;'
             ]
         },
         'medicamento-alto-custo': {
-            viabilityBadge: '🟢 Alta Viabilidade • Tema 106 do STJ / Precedentes do STF',
-            viabilityText: 'O direito à vida e à saúde impõe o fornecimento de medicamentos de alto custo e fármacos especiais (oncológicos, biológicos ou imunoterápicos). Desde que demonstrada a imprescindibilidade do medicamento e a ineficácia das opções oferecidas, obtém-se liminar obrigando o plano ou o Estado a custear o tratamento.',
+            viabilityBadge: 'Tema 106 STJ & Precedentes',
+            viabilityText: 'O fornecimento de medicamentos de alto custo e fármacos especiais (oncológicos, biológicos ou imunoterápicos) possui respaldo na legislação e nos precedentes dos Tribunais Superiores. Havendo demonstração da imprescindibilidade clínica do fármaco, analisa-se a via adequada para pleitear o fornecimento junto ao plano ou ao SUS.',
             documents: [
                 'Receituário médico atualizado constando a denominação genérica (princípio ativo), dosagem e posologia;',
                 'Relatório do médico assistente fundamentando a necessidade do fármaco e a ineficácia dos tratamentos padronizados;',
@@ -110,17 +110,17 @@ function initTriageWizard() {
             ]
         },
         'autismo-terapias': {
-            viabilityBadge: '🟢 Ampla Jurisprudência • Resoluções ANS & STJ',
-            viabilityText: 'A jurisprudência do Superior Tribunal de Justiça e normas vigentes da ANS vedam a fixação de limite temporal ou de sessões para terapias multidisciplinares de pessoas com Transtorno do Espectro Autista (TEA). O plano deve cobrir integralmente o número de horas e métodos prescritos pelo médico (Método ABA, Fonoaudiologia, Terapia Ocupacional, etc).',
+            viabilityBadge: 'Resoluções ANS & STJ',
+            viabilityText: 'A jurisprudência do Superior Tribunal de Justiça e normas vigentes da ANS estabelecem parâmetros protetivos para terapias multidisciplinares em pessoas com Transtorno do Espectro Autista (TEA), vedando a imposição de limites arbitrários às sessões prescritas pelo médico assistente (Método ABA, Fonoaudiologia, Terapia Ocupacional).',
             documents: [
                 'Laudo médico com diagnóstico de TEA (CID-10 ou CID-11) e plano terapêutico individual com a carga horária semanal indicada;',
                 'Comprovante de recusa de cobertura, descredenciamento de clínica ou imposição de teto de sessões pela operadora;',
-                'Contrato do plano de saúde e comprovantes de adimplemento.'
+                'Contrato do plano de saúde e comprovantes de pagamento.'
             ]
         },
         'erro-medico': {
-            viabilityBadge: '⚖️ Análise Técnica Especializada • Responsabilidade Civil & Perícia',
-            viabilityText: 'A apuração de suposto erro médico, falha no dever de informação ou erro odontológico exige rigorosa auditoria documental do prontuário para demonstração do nexo de causalidade e dos danos sofridos, visando indenização por danos materiais, estéticos e morais.',
+            viabilityBadge: 'Responsabilidade Civil & Perícia',
+            viabilityText: 'A apuração de suposto erro médico, odontológico ou hospitalar exige criteriosa auditoria documental do prontuário para análise técnica do nexo de causalidade e dos danos sofridos, visando à devida reparação cível.',
             documents: [
                 'Cópia integral do prontuário médico e hospitalar (prontuário de internação, folha de sala e anestesia);',
                 'Exames de imagem, laboratoriais e laudos anteriores e posteriores ao procedimento;',
@@ -128,8 +128,8 @@ function initTriageWizard() {
             ]
         },
         'reajuste-abusivo': {
-            viabilityBadge: '🟢 Alta Viabilidade • Estatuto do Idoso & Súmulas Judiciais',
-            viabilityText: 'Reajustes desproporcionais por faixa etária (notadamente o aumento de 59 anos) ou sinistralidade sem demonstração de cálculo atuarial transparente são sistematicamente anulados pela Justiça, restabelecendo-se mensalidades justas com devolução em dobro ou simples das quantias pagas a mais.',
+            viabilityBadge: 'Estatuto do Idoso & Parâmetros Judiciais',
+            viabilityText: 'Reajustes por mudança de faixa etária (notadamente o aumento aos 59 anos) ou índices de sinistralidade sem demonstração atuarial transparente podem ser submetidos à revisão judicial, buscando o reequilíbrio das mensalidades e a devida adequação contratual.',
             documents: [
                 'Histórico dos boletos ou faturas pagos nos últimos 12 a 24 meses;',
                 'Contrato inicial do plano de saúde e comunicados formais de reajuste emitidos pela operadora;',
@@ -137,8 +137,8 @@ function initTriageWizard() {
             ]
         },
         'assessoria-medica': {
-            viabilityBadge: '🛡️ Gestão Jurídica Preventiva • Compliance Médico & CRM',
-            viabilityText: 'Assessoria jurídica estratégica para médicos e clínicas de saúde focada em prevenção de processos judiciais, auditoria de Termos de Consentimento Informado (TCLE), adequação de prontuários eletrônicos e defesa técnica contenciosa em sindicâncias perante o CRM/CFM.',
+            viabilityBadge: 'Compliance Médico & CRM',
+            viabilityText: 'Assessoria jurídica estratégica para médicos e clínicas de saúde focada em prevenção de processos judiciais, auditoria de Termos de Consentimento Informado (TCLE), adequação de prontuários eletrônicos e defesa técnica em sindicâncias perante o CRM/CFM.',
             documents: [
                 'Cópia da notificação ou citação ética do CRM/CFM (se houver procedimento em andamento);',
                 'Prontuário médico, fichas de atendimento e TCLE aplicados no caso concreto;',

@@ -20,6 +20,11 @@ if (file_exists($fullPath) && !is_dir($fullPath)) {
 
 // 3. Rotas amigáveis mapeadas
 $routes = [
+    '/admin' => '/admin.php',
+    '/admin/' => '/admin.php',
+    '/login' => '/login.php',
+    '/login/' => '/login.php',
+    '/logout' => '/admin.php',
     '/sitemap.xml' => '/sitemap.php',
     '/robots.txt' => '/robots.txt',
     '/artigos' => '/artigos/index.php',
@@ -39,6 +44,16 @@ $routes = [
     '/cookies' => '/politica-de-cookies.php',
     '/privacidade' => '/politica-de-cookies.php'
 ];
+
+// Rota dinâmica para artigos do blog: /artigos/{slug}
+if (preg_match('#^/artigos/([^/]+)/?$#', $uri, $matches)) {
+    $slug = $matches[1];
+    if ($slug !== 'index' && $slug !== 'index.php') {
+        $_GET['slug'] = $slug;
+        require __DIR__ . '/artigos/post.php';
+        return;
+    }
+}
 
 if (isset($routes[$uri])) {
     $target = __DIR__ . $routes[$uri];

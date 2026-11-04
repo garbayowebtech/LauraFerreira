@@ -44,11 +44,8 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Breadcrumb -->
         <nav aria-label="Navegação estruturada" style="margin-bottom: 1.5rem; font-size: 0.875rem; color: var(--color-muted);">
             <a href="/" style="color: var(--color-terracotta);">Início</a> &gt; 
-            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a> &gt; 
-            <span>Medicamentos de Alto Custo</span>
+            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a>
         </nav>
-
-        <span class="badge badge-terracotta" style="margin-bottom: 1rem;">Acesso a Medicamentos</span>
 
         <h1 style="font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.25; margin-bottom: 1.25rem;">
             Medicamentos Fora do Rol da ANS: Quando a Justiça Obriga o Fornecimento pelo Plano e pelo SUS?
@@ -127,7 +124,7 @@ require_once __DIR__ . '/../includes/header.php';
                 <span>Voltar à Página Principal</span>
             </a>
             <a href="https://wa.me/5521993292332" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
-                <span>Falar com a Especialista</span>
+                <span>Falar com a Advogada</span>
             </a>
         </div>
 

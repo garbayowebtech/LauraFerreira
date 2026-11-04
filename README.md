@@ -10,7 +10,7 @@ O projeto é construído com arquitetura **Server-Side Rendering (SSR)** em PHP 
 
 1. **Hero de Autoridade**:
    - Imagem de fundo jurídica com sobreposição escurecida para legibilidade impecável;
-   - Destaque em plantão de liminares de urgência (24h a 48h);
+   - Atuação em plantão de medidas liminares e tutelas de urgência;
    - Call to action duplo direcionado para triagem online e atendimento imediato via WhatsApp.
 
 2. **Assistente Interativo de Triagem & Pré-Avaliação (`#triagem`)**:

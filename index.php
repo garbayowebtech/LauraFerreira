@@ -5,7 +5,7 @@
  */
 
 $pageTitle = "Dra. Laura Ferreira | Advogada Especialista em Direito Médico e da Saúde • Rio de Janeiro e Brasil";
-$pageDescription = "Defesa especializada contra negativas de planos de saúde, obtenção de medicamentos de alto custo pelo SUS/planos e ações de erro médico. Liminares em 24h a 48h. Atendimento humanizado em todo o Brasil.";
+$pageDescription = "Defesa especializada contra negativas de planos de saúde, obtenção de medicamentos de alto custo pelo SUS/planos e ações de erro médico. Atendimento humanizado em todo o Brasil.";
 $pageKeywords = "advogada direito médico, direito da saúde rio de janeiro, liminar plano de saúde, negativa de cirurgia plano, medicamento alto custo SUS, erro médico indenização, tratamento autismo ABA plano, Dra Laura Ferreira advocacia";
 $canonicalUrl = "https://lauraferreira.adv.br/";
 $ogImage = "https://lauraferreira.adv.br/assets/logo_1.png";
@@ -24,7 +24,7 @@ require_once __DIR__ . '/includes/header.php';
       "name": "O plano de saúde negou minha cirurgia ou exame. O que fazer imediatamente?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Exija a negativa formal por escrito com a justificativa do plano. Com o laudo médico detalhado em mãos comprovando a necessidade e a urgência, é possível ingressar com uma Ação Judicial com Pedido de Liminar para que a Justiça determine a autorização do procedimento em 24 a 48 horas."
+        "text": "Exija a negativa formal por escrito com a justificativa do plano. Com o laudo médico detalhado em mãos comprovando a necessidade e a urgência, é possível ingressar com uma Ação Judicial com Pedido de Tutela de Urgência (Liminar) para que a Justiça determine a autorização prioritária do procedimento."
       }
     },
     {
@@ -32,7 +32,7 @@ require_once __DIR__ . '/includes/header.php';
       "name": "Quanto tempo demora para sair uma decisão liminar na área da saúde?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Em casos de urgência e emergência com risco de agravamento ou risco de vida, o juiz costuma apreciar o pedido de liminar entre 24 e 48 horas, mesmo durante fins de semana e feriados por meio do Plantão Judiciário."
+        "text": "Em casos de urgência e emergência com risco de agravamento ou risco de vida, o pedido de tutela de urgência é analisado com prioridade legal pelo juiz ou pelo Plantão Judiciário, inclusive durante noites e fins de semana."
       }
     },
     {
@@ -79,22 +79,22 @@ require_once __DIR__ . '/includes/header.php';
             <!-- Lado Esquerdo: Frases de Impacto & Hero Content -->
             <div class="hero-content reveal active">
                 <h1 class="hero-title">
-                    Defesa Jurídica Especializada e Humanizada na Proteção do Seu <span class="highlight-terracotta">Direito à Saúde</span>.
+                    A sua saúde merece atenção. <span class="highlight-terracotta">Os seus direitos, também.</span>
                 </h1>
 
                 <p class="hero-subtitle">
-                    Atuação estratégica e célere contra negativas de planos de saúde, obtenção de medicamentos de alto custo e reparação em casos de erro médico. Resposta imediata para casos urgentes no Rio de Janeiro e em todo o Brasil.
+                    Atuação em Direito Médico e da Saúde, com orientação jurídica individualizada e compromisso com cada demanda.
                 </p>
 
-                <!-- Indicadores de Credibilidade -->
-                <div class="hero-stats-row">
+                <!-- Indicadores de Credibilidade (Oculto conforme solicitado) -->
+                <div class="hero-stats-row" style="display: none;" aria-hidden="true">
                     <div class="hero-stat-item">
                         <span class="stat-number">+500</span>
                         <span class="stat-label">Casos e situações analisadas com foco exclusivo na saúde</span>
                     </div>
                     <div class="hero-stat-item">
-                        <span class="stat-number">24h/48h</span>
-                        <span class="stat-label">Celeridade em pedidos de tutela de urgência (liminares)</span>
+                        <span class="stat-number">Especializada</span>
+                        <span class="stat-label">Atuação dedicada em Direito Médico e da Saúde</span>
                     </div>
                     <div class="hero-stat-item">
                         <span class="stat-number">Nacional</span>
@@ -192,7 +192,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Pedido de liminar de urgência em 24h a 48h</span>
+                        <span>Pedido de tutela de urgência (liminar)</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
@@ -216,7 +216,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <h3 class="area-card-title">Medicamentos de Alto Custo (Planos e SUS)</h3>
                 <p class="area-card-desc">
-                    Garantia judicial do fornecimento de fármacos oncológicos, imunobiológicos e tratamentos para doenças raras negados pelo Estado ou convênio.
+                    Atuação jurídica para o fornecimento de fármacos oncológicos, imunobiológicos e tratamentos para doenças raras negados pelo Estado ou convênio.
                 </p>
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
@@ -254,7 +254,7 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Derrubada de limitação abusiva de sessões</span>
+                        <span>Questionamento de limitação abusiva de sessões</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
@@ -262,7 +262,7 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                 </div>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20cobertura%20de%20terapias%20para%20Autismo%20%28TEA%29." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Garantir Terapias TEA</span>
+                    <span>Consultar Terapias TEA</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </article>
@@ -559,7 +559,7 @@ require_once __DIR__ . '/includes/header.php';
                         <div>
                             <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
                                 <strong class="option-text-main" style="font-size: 1rem; color: #FCA5A5;">Altíssima Urgência</strong>
-                                <span class="badge" style="background: rgba(239, 68, 68, 0.35); color: #FECACA; font-size: 0.7rem; padding: 2px 6px; border: 1px solid rgba(239, 68, 68, 0.5);">Risco de vida / Intervenção imediata</span>
+                                <span class="badge" style="background: rgba(181, 161, 136, 0.20); color: #F6F5F0; font-size: 0.7rem; padding: 2px 8px; border: 1px solid rgba(181, 161, 136, 0.45);">Risco de vida / Intervenção imediata</span>
                             </div>
                             <span style="font-size: 0.825rem; color: #D1D5DB; display: block; margin-top: 4px;">Internação em UTI/CTI, cirurgia emergencial ou suspensão abrupta de medicação vital</span>
                         </div>
@@ -641,20 +641,6 @@ require_once __DIR__ . '/includes/header.php';
                             <span class="triage-summary-label">Nível de Urgência:</span>
                             <strong id="triageSummaryUrgency" class="triage-summary-val" style="color: #FCD34D;">-</strong>
                         </div>
-                    </div>
-
-                    <!-- Diagnóstico de Viabilidade Jurídica Prévia -->
-                    <div class="triage-viability-card">
-                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
-                            <strong style="color: var(--color-white); font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem;">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E28863" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                                Diagnóstico Jurídico Preliminar
-                            </strong>
-                            <span class="triage-viability-badge" id="triageViabilityBadge">🟢 Alta Viabilidade com Pedido de Liminar</span>
-                        </div>
-                        <p id="triageViabilityText" style="color: #D1D5DB; font-size: 0.88rem; line-height: 1.55; margin-bottom: 0;">
-                            <!-- Preenchido dinamicamente via JS -->
-                        </p>
                     </div>
 
                     <!-- Checklist de Documentos Recomendados -->
@@ -808,9 +794,9 @@ require_once __DIR__ . '/includes/header.php';
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
             <linearGradient id="lineGrad-como-funciona" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#A55738" stop-opacity="0"/>
-                <stop offset="5%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#A55738" stop-opacity="1"/>
+                <stop offset="0%" stop-color="#B5A188" stop-opacity="0"/>
+                <stop offset="5%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#B5A188" stop-opacity="1"/>
             </linearGradient>
         </defs>
         <rect x="0" y="0" width="100%" height="100%" fill="url(#lineGrad-como-funciona)" />
@@ -820,7 +806,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="badge badge-terracotta section-tag">Passo a Passo</span>
             <h2>Como Funciona o Nosso Atendimento?</h2>
             <p>
-                Transparência e agilidade desde o primeiro contato. Entenda o caminho até a concessão da sua ordem judicial:
+                Transparência, rigor técnico e acompanhamento em cada etapa. Entenda o processo de atuação na defesa dos seus direitos:
             </p>
         </div>
 
@@ -833,9 +819,9 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <span class="step-number">01</span>
                 </div>
-                <h3 class="step-title">Contato Inicial & Envio de Documentos</h3>
+                <h3 class="step-title">Contato inicial e análise da demanda</h3>
                 <p class="step-desc">
-                    Você entra em contato via WhatsApp ou formulário e nos encaminha a negativa por escrito, o laudo do médico assistente e sua carteirinha do plano ou cartão SUS.
+                    Compreensão da situação apresentada, avaliação preliminar dos documentos e identificação das necessidades jurídicas do cliente.
                 </p>
             </div>
 
@@ -846,22 +832,9 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <span class="step-number">02</span>
                 </div>
-                <h3 class="step-title">Análise Jurídico-Médica Imediata</h3>
+                <h3 class="step-title">Assessoria consultiva e atuação administrativa</h3>
                 <p class="step-desc">
-                    A Dra. Laura analisa criteriosamente a viabilidade legal, a urgência clínica e a jurisprudência atualizada para definir a estratégia processual mais rápida e segura.
-                </p>
-            </div>
-
-            <div class="step-card reveal">
-                <div class="step-top-row">
-                    <div class="step-icon-box">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                    </div>
-                    <span class="step-number">03</span>
-                </div>
-                <h3 class="step-title">Ação com Pedido de Liminar</h3>
-                <p class="step-desc">
-                    Elaboração e distribuição imediata da ação perante a Vara Cível, Fazenda Pública ou Plantão Judiciário, requerendo tutela antecipada de urgência em caráter prioritário.
+                    Orientação jurídica, análise de contratos e documentos, elaboração de requerimentos, notificações e recursos administrativos, além da condução das providências burocráticas necessárias à busca de uma solução extrajudicial.
                 </p>
             </div>
 
@@ -870,11 +843,24 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="step-icon-box">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
                     </div>
+                    <span class="step-number">03</span>
+                </div>
+                <h3 class="step-title">Atuação judicial, quando necessária</h3>
+                <p class="step-desc">
+                    Não sendo possível solucionar a demanda administrativamente, avaliação das medidas judiciais cabíveis, incluindo pedidos de tutela de urgência quando presentes os requisitos legais.
+                </p>
+            </div>
+
+            <div class="step-card reveal">
+                <div class="step-top-row">
+                    <div class="step-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
                     <span class="step-number">04</span>
                 </div>
-                <h3 class="step-title">Cumprimento & Acompanhamento</h3>
+                <h3 class="step-title">Acompanhamento processual</h3>
                 <p class="step-desc">
-                    Com a liminar concedida pelo juiz, providenciamos a intimação urgente do plano ou do poder público sob pena de multa diária, garantindo a realização do tratamento.
+                    Condução da demanda judicial, acompanhamento das decisões e adoção das providências processuais pertinentes até a sentença, conforme o escopo da contratação.
                 </p>
             </div>
 
@@ -898,9 +884,9 @@ require_once __DIR__ . '/includes/header.php';
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
             <linearGradient id="lineGrad-liminar" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="90%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#A55738" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="90%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#B5A188" stop-opacity="0"/>
             </linearGradient>
         </defs>
         <rect x="0" y="0" width="100%" height="100%" fill="url(#lineGrad-liminar)" />
@@ -917,24 +903,15 @@ require_once __DIR__ . '/includes/header.php';
                         O Que é e Como Funciona uma Liminar na Saúde?
                     </h2>
                     <p style="color: #E2E6EC; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
-                        A <strong>Tutela de Urgência (Liminar)</strong>, fundamentada no Artigo 300 do Código de Processo Civil, é uma ordem provisória expedida pelo juiz logo no início do processo. Ela visa compelir o plano de saúde ou o SUS a autorizar uma cirurgia, internar em UTI ou fornecer um remédio essencial <strong>em até 24h ou 48h</strong>, antes mesmo do julgamento final da ação.
+                        A <strong>Tutela de Urgência (Liminar)</strong>, fundamentada no Artigo 300 do Código de Processo Civil, é uma ordem provisória expedida pelo juiz logo no início do processo. Ela visa compelir o plano de saúde ou o SUS a autorizar uma cirurgia, internar em UTI ou fornecer um remédio essencial com prioridade e celeridade, antes mesmo do julgamento final da ação.
                     </p>
-                    <p style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.6;">
-                        Para obter uma liminar favorável, é crucial a apresentação de um <em>laudo médico minucioso</em> demonstrando a probabilidade do direito (fumus boni iuris) e o perigo de dano irreparável à vida ou à integridade do paciente (periculum in mora).
+                    <p style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.75rem;">
+                        Para a análise judicial do pedido de liminar, é indispensável a apresentação de um <em>laudo médico minucioso</em> demonstrando a probabilidade do direito (fumus boni iuris) e o perigo de dano à vida ou à integridade do paciente (periculum in mora).
                     </p>
-                </div>
-
-                <div>
-                    <div class="liminar-highlight-card">
-                        <h4 style="color: var(--color-white); font-size: 1.15rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E28863" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                            <span>Plantão para Emergências</span>
-                        </h4>
-                        <p style="color: #D1D5DB; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem;">
-                            Em situações de risco iminente, nossa equipe atua junto ao Plantão Noturno e dos Finais de Semana dos Tribunais de Justiça para assegurar o atendimento médico urgente.
-                        </p>
-                        <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Preciso%20de%20uma%20liminar%20urgente%20na%20sa%C3%BAde." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width: 100%;">
-                            <span>Acionar Plantão de Liminares</span>
+                    <div>
+                        <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20pedido%20de%20liminar." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                            <span>Orientação sobre Liminares</span>
                         </a>
                     </div>
                 </div>
@@ -946,6 +923,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==============================================================================
      SEÇÃO 8: DEPOIMENTOS DE CLIENTES
      ============================================================================== -->
+<?php if (false): // Ocultado temporariamente até inclusão de avaliações reais ?>
 <section class="section section-alt" id="depoimentos">
     <div class="container">
         <div class="section-header reveal">
@@ -961,7 +939,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="testimonial-card reveal">
                 <div class="testimonial-stars">★★★★★</div>
                 <p class="testimonial-quote">
-                    "O plano de saúde negou a prótese necessária para a cirurgia da coluna da minha mãe com menos de 3 dias para a internação. Estávamos em desespero. A Dra. Laura conseguiu uma liminar no plantão judicial em menos de 24 horas. Minha mãe operou e está ótima!"
+                    "O plano de saúde negou a prótese necessária para a cirurgia da coluna da minha mãe a poucos dias da internação. Estávamos em desespero. A Dra. Laura atuou no plantão judicial com máxima agilidade e a liminar foi deferida. Minha mãe operou e está ótima!"
                 </p>
                 <div class="testimonial-author">
                     <div class="author-avatar">MS</div>
@@ -975,7 +953,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="testimonial-card reveal">
                 <div class="testimonial-stars">★★★★★</div>
                 <p class="testimonial-quote">
-                    "Meu filho foi diagnosticado com TEA e o convênio limitava a fonoaudiologia e o método ABA a pouquíssimas sessões mensais. A Dra. Laura explicou tudo com muita sensibilidade e garantiu na Justiça a cobertura ilimitada de todas as terapias indicadas."
+                    "Meu filho foi diagnosticado com TEA e o convênio limitava a fonoaudiologia e o método ABA a pouquíssimas sessões mensais. A Dra. Laura explicou tudo com muita sensibilidade e conduziu todo o processo que possibilitou a cobertura integral de todas as terapias indicadas."
                 </p>
                 <div class="testimonial-author">
                     <div class="author-avatar">RF</div>
@@ -1010,6 +988,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </div>
 </section>
+<?php endif; ?>
 
 <!-- ==============================================================================
      SEÇÃO 9: PERGUNTAS FREQUENTES (FAQ COM ACCORDION)
@@ -1019,10 +998,10 @@ require_once __DIR__ . '/includes/header.php';
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
             <linearGradient id="lineGrad-faq" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#A55738" stop-opacity="0.15"/>
-                <stop offset="6%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="94%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#A55738" stop-opacity="0.15"/>
+                <stop offset="0%" stop-color="#B5A188" stop-opacity="0.15"/>
+                <stop offset="6%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="94%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#B5A188" stop-opacity="0.15"/>
             </linearGradient>
         </defs>
         <rect x="0" y="0" width="100%" height="100%" fill="url(#lineGrad-faq)" />
@@ -1056,14 +1035,14 @@ require_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question" aria-expanded="false">
                     <div class="faq-question-content">
-                        <span class="faq-category-tag">Urgência & Prazos</span>
+                        <span class="faq-category-tag">Tutela de Urgência</span>
                         <span class="faq-question-title">Quanto tempo demora para sair uma decisão liminar na área da saúde?</span>
                     </div>
                     <div class="faq-icon">+</div>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Em situações graves ou de urgência comprovada pelo laudo médico, o juiz analisa e decide o pedido de liminar geralmente <strong>entre 24h e 48 horas</strong> após a distribuição do processo. Em casos de risco iminente de morte durante a noite ou feriados, o pedido é levado ao Plantão Judiciário, sendo apreciado em poucas horas.
+                        Em situações graves ou de urgência comprovada pelo laudo médico, o pedido de liminar é apreciado pelo juiz com prioridade legal após a distribuição do processo. Em situações com risco iminente de agravamento ou morte durante noites, fins de semana ou feriados, o pedido pode ser apreciado no Plantão Judiciário, conforme a urgência do caso concreto.
                     </p>
                 </div>
             </div>
@@ -1152,14 +1131,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/pagou-pelo-tratamento-reembolso.php" class="article-card-thumb-link" aria-label="Ler: Pagou pelo tratamento? Veja quando há direito ao reembolso!">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/pagou-pelo-tratamento-reembolso.webp" alt="Pagou pelo tratamento? Veja quando há direito ao reembolso!" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Direito dos Planos</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Direito dos Planos</span>
-                        <span>•</span>
-                        <span>5 min de leitura</span>
+                        <span>⏱ 5 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Pagou pelo tratamento? Veja quando há direito ao reembolso!</h3>
                     <p class="article-card-desc">
@@ -1177,14 +1153,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/autismo-e-planos-de-saude.php" class="article-card-thumb-link" aria-label="Ler: Autismo e Planos de Saúde: O Que Você Precisa Saber">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/autismo-e-planos-de-saude.webp" alt="Autismo e Planos de Saúde: O Que Você Precisa Saber" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Terapias &amp; TEA</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Terapias &amp; TEA</span>
-                        <span>•</span>
-                        <span>4 min de leitura</span>
+                        <span>⏱ 4 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Autismo e Planos de Saúde: O Que Você Precisa Saber</h3>
                     <p class="article-card-desc">
@@ -1202,14 +1175,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/reajuste-plano-de-saude-quando-questionar.php" class="article-card-thumb-link" aria-label="Ler: Reajuste de plano de saúde: quando questionar?">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/reajuste-plano-de-saude-quando-questionar.webp" alt="Reajuste de plano de saúde: quando questionar?" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Reajustes &amp; Consumidor</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Reajustes &amp; Consumidor</span>
-                        <span>•</span>
-                        <span>5 min de leitura</span>
+                        <span>⏱ 5 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Reajuste de plano de saúde: quando questionar?</h3>
                     <p class="article-card-desc">
@@ -1227,14 +1197,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/custos-plano-coparticipacao.php" class="article-card-thumb-link" aria-label="Ler: Quando os custos do plano começam a comprometer o tratamento">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/custos-plano-coparticipacao.webp" alt="Quando os custos do plano começam a comprometer o tratamento" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Coparticipação</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Coparticipação &amp; Custos</span>
-                        <span>•</span>
-                        <span>4 min de leitura</span>
+                        <span>⏱ 4 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Quando os custos do plano começam a comprometer o tratamento</h3>
                     <p class="article-card-desc">
@@ -1252,14 +1219,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/medicamento-alto-custo-o-que-fazer.php" class="article-card-thumb-link" aria-label="Ler: Plano de saúde negou medicamento de alto custo. O que fazer?">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/medicamento-alto-custo-o-que-fazer.webp" alt="Plano de saúde negou medicamento de alto custo. O que fazer?" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Medicamentos</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Medicamentos de Alto Custo</span>
-                        <span>•</span>
-                        <span>4 min de leitura</span>
+                        <span>⏱ 4 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Plano de saúde negou medicamento de alto custo. O que fazer?</h3>
                     <p class="article-card-desc">
@@ -1277,14 +1241,11 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="/artigos/cirurgia-urgente-sem-especialista.php" class="article-card-thumb-link" aria-label="Ler: Precisa fazer uma cirurgia urgente, mas seu plano não tem especialista?">
                     <div class="article-card-thumb">
                         <img src="/assets/artigos/cirurgia-urgente-sem-especialista.webp" alt="Precisa fazer uma cirurgia urgente, mas seu plano não tem especialista?" loading="lazy" width="600" height="340">
-                        <span class="article-thumb-badge">Cirurgias &amp; Urgências</span>
                     </div>
                 </a>
                 <div class="article-card-body">
                     <div class="article-meta">
-                        <span>Cirurgias &amp; Urgências</span>
-                        <span>•</span>
-                        <span>4 min de leitura</span>
+                        <span>⏱ 4 min de leitura</span>
                     </div>
                     <h3 class="article-card-title">Precisa fazer uma cirurgia urgente, mas seu plano não tem especialista?</h3>
                     <p class="article-card-desc">
@@ -1327,10 +1288,10 @@ require_once __DIR__ . '/includes/header.php';
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
             <linearGradient id="lineGrad-contato" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#A55738" stop-opacity="0.15"/>
-                <stop offset="6%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="94%" stop-color="#A55738" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#A55738" stop-opacity="0.15"/>
+                <stop offset="0%" stop-color="#B5A188" stop-opacity="0.15"/>
+                <stop offset="6%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="94%" stop-color="#B5A188" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#B5A188" stop-opacity="0.15"/>
             </linearGradient>
         </defs>
         <rect x="0" y="0" width="100%" height="100%" fill="url(#lineGrad-contato)" />
@@ -1380,7 +1341,7 @@ require_once __DIR__ . '/includes/header.php';
                         <div>
                             <span class="contact-info-label">Instagram Oficial</span>
                             <div class="contact-info-val">
-                                <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" style="color: #E28863; text-decoration: none;">@lauraferreiraadv</a>
+                                <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" style="color: #B5A188; text-decoration: none;">@lauraferreiraadv</a>
                             </div>
                         </div>
                     </div>
@@ -1413,7 +1374,7 @@ require_once __DIR__ . '/includes/header.php';
                     Envie os Detalhes do Seu Caso
                 </h3>
                 <p style="color: #6B7280; font-size: 0.9rem; margin-bottom: 1.75rem;">
-                    Preencha os campos abaixo com sigilo garantido. Retornaremos o mais breve possível.
+                    Preencha os campos abaixo com total sigilo profissional. Retornaremos o mais breve possível.
                 </p>
 
                 <form id="contactForm">

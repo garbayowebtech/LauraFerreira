@@ -66,7 +66,7 @@ if (!function_exists('asset_version')) {
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/assets/logo_1.png">
     <link rel="apple-touch-icon" href="/assets/logo_1.png">
-    <meta name="theme-color" content="#373F51">
+    <meta name="theme-color" content="#182434">
 
     <!-- Schema.org JSON-LD (SEO Local & Advocacia Especializada) -->
     <script type="application/ld+json">
@@ -153,21 +153,22 @@ if (!function_exists('asset_version')) {
                 <img src="/assets/logo_1.png" alt="Logotipo Dra. Laura Ferreira" class="brand-logo-img">
                 <div class="brand-info">
                     <span class="brand-name">LAURA FERREIRA</span>
-                    <span class="brand-subtitle">DIREITO MÉDICO E DA SAÚDE</span>
+                    <span class="brand-subtitle">ADVOCACIA ESPECIALIZADA EM SAÚDE</span>
                 </div>
             </a>
 
-            <!-- Menu de Navegação Simplificado: Início / Áreas de Atuação / Sobre / Contato -->
+            <!-- Menu de Navegação Simplificado: Início / Áreas de Atuação / Blog / Sobre / Contato -->
             <nav class="nav-menu" id="navMenu" aria-label="Navegação Principal">
                 <a href="/#hero" class="nav-link active">Início</a>
                 <a href="/#areas" class="nav-link">Áreas de Atuação</a>
+                <a href="/artigos" class="nav-link">Blog &amp; Artigos</a>
                 <a href="/#sobre" class="nav-link">Sobre</a>
                 <a href="/#contato" class="nav-link">Contato</a>
             </nav>
 
             <div class="header-cta-group">
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura%20Ferreira.%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20especializada." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="headerCtaBtn">
-                    <span>Falar com a Especialista</span>
+                    <span>Falar com a Advogada</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
 
@@ -188,10 +189,10 @@ if (!function_exists('asset_version')) {
     <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu de Navegação Principal" aria-hidden="true">
         <div class="mobile-drawer__header">
             <a href="/" class="brand--drawer">
-                <img src="/assets/logo_2.png" alt="Logotipo Dra. Laura Ferreira" class="brand__logo">
+                <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="brand__logo">
                 <div>
                     <span class="brand__title">LAURA FERREIRA</span>
-                    <span class="brand__subtitle">DIREITO MÉDICO E DA SAÚDE</span>
+                    <span class="brand__subtitle">ADVOCACIA ESPECIALIZADA EM SAÚDE</span>
                 </div>
             </a>
             <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Fechar Menu">
@@ -228,6 +229,20 @@ if (!function_exists('asset_version')) {
                     <div class="mobile-nav-text">
                         <strong>Áreas de Atuação</strong>
                         <span>Cirurgias, Medicamentos e SUS</span>
+                    </div>
+                    <span class="mobile-nav-arrow">›</span>
+                </a>
+
+                <a href="/artigos" class="mobile-nav-item">
+                    <span class="mobile-nav-icon">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </span>
+                    <div class="mobile-nav-text">
+                        <strong>Blog &amp; Artigos</strong>
+                        <span>Orientações jurídicas em saúde</span>
                     </div>
                     <span class="mobile-nav-arrow">›</span>
                 </a>

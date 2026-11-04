@@ -52,7 +52,7 @@
                     background: rgba(36, 42, 55, 0.94);
                     backdrop-filter: blur(16px);
                     -webkit-backdrop-filter: blur(16px);
-                    border: 1px solid rgba(234, 224, 213, 0.18);
+                    border: 1px solid rgba(246, 245, 240, 0.18);
                     border-radius: 16px;
                     padding: 20px 24px;
                     display: flex;
@@ -61,7 +61,7 @@
                     justify-content: space-between;
                     gap: 24px;
                     z-index: 999998;
-                    box-shadow: 0 16px 40px rgba(27, 27, 30, 0.4), 0 0 20px rgba(165, 87, 56, 0.15);
+                    box-shadow: 0 16px 40px rgba(15, 23, 34, 0.4), 0 0 20px rgba(181, 161, 136, 0.15);
                     opacity: 0;
                     transform: translateY(24px) scale(0.98);
                     transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
@@ -130,8 +130,8 @@
                 }
 
                 .cookie-btn-accept {
-                    background: #A55738;
-                    color: #FFFFFF;
+                    background: #B5A188;
+                    color: #0F1722;
                     border: 1px solid rgba(255, 255, 255, 0.1);
                     border-radius: 8px;
                     padding: 10px 22px;
@@ -142,12 +142,13 @@
                     align-items: center;
                     gap: 6px;
                     transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
-                    box-shadow: 0 4px 12px rgba(165, 87, 56, 0.28);
+                    box-shadow: 0 4px 12px rgba(181, 161, 136, 0.28);
                 }
 
                 .cookie-btn-accept:hover {
-                    background: #8E482C;
-                    box-shadow: 0 6px 16px rgba(165, 87, 56, 0.4);
+                    background: #9E8A73;
+                    color: #FFFFFF;
+                    box-shadow: 0 6px 16px rgba(181, 161, 136, 0.4);
                 }
 
                 .cookie-btn-accept:active {

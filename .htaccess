@@ -9,10 +9,15 @@
     # Sitemap XML
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
+    # Painel CMS e Login
+    RewriteRule ^admin/?$ admin.php [L]
+    RewriteRule ^login/?$ login.php [L]
+
     # URLs Amigáveis para Artigos
     RewriteRule ^artigos/plano-negou-cirurgia/?$ artigos/plano-negou-cirurgia.php [L]
     RewriteRule ^artigos/medicamentos-alto-custo/?$ artigos/medicamentos-alto-custo.php [L]
     RewriteRule ^artigos/reajuste-faixa-etaria/?$ artigos/reajuste-faixa-etaria.php [L]
+    RewriteRule ^artigos/([^/]+)/?$ artigos/post.php?slug=$1 [L,QSA]
 
     # URLs Institucionais
     RewriteRule ^politica-de-cookies/?$ politica-de-cookies.php [L]

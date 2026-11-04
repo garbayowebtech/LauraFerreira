@@ -11,6 +11,7 @@ vendor/
 # Dados de Leads e Privacidade (LGPD)
 data/*.json
 !data/.gitkeep
+data/.cache/
 *.log
 
 # Arquivos do Sistema Operacional

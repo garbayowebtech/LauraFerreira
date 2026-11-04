@@ -4,8 +4,8 @@
  * Artigo SEO 1: Plano negou cirurgia ou exame
  */
 
-$pageTitle = "Plano Negou Cirurgia ou Exame? Saiba Como Agir e Reverter em 48h | Dra. Laura Ferreira";
-$pageDescription = "Teve cirurgia, exame ou internação negada pelo plano de saúde? Veja como obter uma liminar de urgência na Justiça em 24h a 48h e garantir seu tratamento.";
+$pageTitle = "Plano Negou Cirurgia ou Exame? Saiba Como Agir e Reverter na Justiça | Dra. Laura Ferreira";
+$pageDescription = "Teve cirurgia, exame ou internação negada pelo plano de saúde? Veja como pleitear uma liminar de urgência na Justiça para a realização do seu tratamento.";
 $pageKeywords = "plano negou cirurgia, negativa de cobertura plano de saúde, liminar contra plano de saúde, negativa de stent prótese, advogado direito médico rio de janeiro";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/plano-negou-cirurgia.php";
 $ogImage = "https://lauraferreira.adv.br/assets/hero-bg.webp";
@@ -18,7 +18,7 @@ require_once __DIR__ . '/../includes/header.php';
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Plano de Saúde Negou Cirurgia ou Exame? Saiba Como Agir e Reverter em 48h",
+  "headline": "Plano de Saúde Negou Cirurgia ou Exame? Saiba Como Agir e Reverter na Justiça",
   "description": "Guia prático e jurídico sobre como contestar a negativa de cirurgia, exames e materiais pelo plano de saúde via pedido de liminar na Justiça.",
   "author": {
     "@type": "Person",
@@ -44,14 +44,11 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Breadcrumb -->
         <nav aria-label="Navegação estruturada" style="margin-bottom: 1.5rem; font-size: 0.875rem; color: var(--color-muted);">
             <a href="/" style="color: var(--color-terracotta);">Início</a> &gt; 
-            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a> &gt; 
-            <span>Negativa de Cirurgia</span>
+            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a>
         </nav>
 
-        <span class="badge badge-terracotta" style="margin-bottom: 1rem;">Direito dos Planos de Saúde</span>
-
         <h1 style="font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.25; margin-bottom: 1.25rem;">
-            Plano de Saúde Negou Sua Cirurgia ou Exame? Saiba Como Agir e Reverter na Justiça em até 48 Horas
+            Plano de Saúde Negou Sua Cirurgia ou Exame? Saiba Como Agir e Buscar Seus Direitos na Justiça
         </h1>
 
         <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(55,63,81,0.1); font-size: 0.875rem; color: var(--color-muted);">
@@ -81,7 +78,7 @@ require_once __DIR__ . '/../includes/header.php';
             </p>
             <ul style="list-style: disc; margin-left: 1.5rem; margin-bottom: 1.5rem;">
                 <li style="margin-bottom: 0.75rem;">
-                    <strong>Exija a negativa por escrito:</strong> Conforme determinação da Resolução Normativa nº 395/2016 da ANS, a operadora é obrigada a fornecer a negativa por escrito em até 24 a 48 horas, apontando de forma clara o motivo contratual ou legal.
+                    <strong>Exija a negativa por escrito:</strong> Conforme determinação da Resolução Normativa nº 395/2016 da ANS, a operadora é obrigada a fornecer a negativa por escrito com celeridade, apontando de forma clara o motivo contratual ou legal.
                 </li>
                 <li style="margin-bottom: 0.75rem;">
                     <strong>Anote todos os protocolos:</strong> Registre números de protocolo, horários e nomes dos atendentes com quem conversou.
@@ -107,7 +104,7 @@ require_once __DIR__ . '/../includes/header.php';
                     Seu caso tem urgência clínica comprovada?
                 </h4>
                 <p style="margin-bottom: 1rem; font-size: 0.95rem; color: #4A5568;">
-                    Em situações de emergência hospitalar ou cirurgias marcadas para os próximos dias, o pedido pode ser apreciado no Plantão Judiciário em poucas horas.
+                    Em situações de emergência hospitalar ou cirurgias agendadas, o pedido pode ser apreciado com prioridade no Plantão Judiciário.
                 </p>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Li%20seu%20artigo%20sobre%20negativa%20de%20cirurgia%20e%20preciso%20de%20ajuda%20urgente." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                     <span>Falar Agora no WhatsApp da Dra. Laura</span>

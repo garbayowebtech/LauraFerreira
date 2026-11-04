@@ -45,11 +45,8 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Breadcrumb -->
         <nav aria-label="Navegação estruturada" class="article-breadcrumb">
             <a href="/">Início</a> &gt; 
-            <a href="/artigos/">Artigos &amp; Orientações</a> &gt; 
-            <span>Direito dos Planos</span>
+            <a href="/artigos/">Artigos &amp; Orientações</a>
         </nav>
-
-        <span class="badge badge-terracotta article-category-badge">Direito dos Planos</span>
 
         <h1 class="article-single-title">
             Pagou pelo tratamento? Veja quando há direito ao reembolso!
@@ -154,18 +151,18 @@ Instagram: @lauraferreiraadv</p>
         <div class="article-cta-box">
             <div class="article-cta-box__inner">
                 <div>
-                    <span class="badge badge-terracotta" style="margin-bottom: 0.5rem;">Atendimento Especializado</span>
-                    <h3 style="color: var(--color-slate-dark); font-size: 1.35rem; margin-bottom: 0.5rem;">
+                    <span class="badge badge-terracotta" style="margin-bottom: 0.75rem;">Orientação Individual</span>
+                    <h3 style="color: var(--color-slate-dark); font-size: 1.4rem; margin-bottom: 0.6rem;">
                         Você ou sua família estão enfrentando esta situação?
                     </h3>
-                    <p style="color: #4B5563; font-size: 0.95rem; margin-bottom: 0;">
-                        A Dra. Laura Ferreira analisa a documentação médica e contratual para indicar a via mais célere e segura para a garantia dos seus direitos.
+                    <p style="color: #4B5563; font-size: 0.98rem; margin-bottom: 0;">
+                        A Dra. Laura Ferreira analisa a documentação médica e contratual para indicar a via mais célere e segura para a defesa dos seus direitos.
                     </p>
                 </div>
-                <div style="flex-shrink: 0;">
-                    <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura%20Ferreira.%20Li%20seu%20artigo%20sobre%20Pagou%20pelo%20tratamento?%20Veja%20quando%20há%20direito%20ao%20reembolso!%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-                        <span>Falar no WhatsApp</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+                <div style="width: 100%; display: flex; justify-content: center;">
+                    <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura%20Ferreira.%20Li%20seu%20artigo%20sobre%20Pagou%20pelo%20tratamento?%20Veja%20quando%20há%20direito%20ao%20reembolso!%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+                        <span>Falar com a Advogada</span>
                     </a>
                 </div>
             </div>

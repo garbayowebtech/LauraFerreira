@@ -44,11 +44,8 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Breadcrumb -->
         <nav aria-label="Navegação estruturada" style="margin-bottom: 1.5rem; font-size: 0.875rem; color: var(--color-muted);">
             <a href="/" style="color: var(--color-terracotta);">Início</a> &gt; 
-            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a> &gt; 
-            <span>Reajustes de Planos de Saúde</span>
+            <a href="/#artigos" style="color: var(--color-terracotta);">Artigos</a>
         </nav>
-
-        <span class="badge badge-terracotta" style="margin-bottom: 1rem;">Proteção ao Consumidor & Idoso</span>
 
         <h1 style="font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.25; margin-bottom: 1.25rem;">
             Reajuste por Faixa Etária aos 59 Anos: Quando a Justiça Considera o Aumento Abusivo?

@@ -4,35 +4,53 @@
    ============================================================================== */
 
 :root {
-    /* Paleta Oficial do Projeto */
-    --color-terracotta: #A55738;
-    --color-terracotta-hover: #8E482C;
-    --color-terracotta-light: #F7EEE9;
-    --color-terracotta-glow: rgba(165, 87, 56, 0.25);
+    /* Nova Paleta Oficial do Projeto (assets/nova_paleta.jpeg)
+       1. Azul Marinho Profundo: #182434
+       2. Champagne / Dourado Suave: #B5A188
+       3. Branco Marfim: #F6F5F0
+       4. Grafite: #30353B
+    */
+    --color-navy: #182434;
+    --color-navy-dark: #0F1722;
+    --color-navy-light: #EBF1F7;
+
+    --color-champagne: #B5A188;
+    --color-champagne-hover: #9E8A73;
+    --color-champagne-light: #F7F4EE;
+    --color-champagne-glow: rgba(181, 161, 136, 0.3);
+
+    /* Acento principal mapeado para Champagne Suave (antigo Terracota) */
+    --color-terracotta: #B5A188;
+    --color-terracotta-hover: #9E8A73;
+    --color-terracotta-light: #F7F4EE;
+    --color-terracotta-glow: rgba(181, 161, 136, 0.3);
     
-    --color-slate: #373F51;
-    --color-slate-dark: #242A37;
-    --color-slate-light: #EBF0F5;
-    --color-slate-glow: rgba(55, 63, 81, 0.2);
+    /* Tom Escuro / Base Primária mapeado para Azul Marinho Profundo (antigo Slate) */
+    --color-slate: #182434;
+    --color-slate-dark: #0F1722;
+    --color-slate-light: #EBF1F7;
+    --color-slate-glow: rgba(24, 36, 52, 0.25);
 
-    --color-ivory: #EAE0D5;
-    --color-ivory-light: #F6F2EC;
-    --color-ivory-dark: #D8CCC0;
+    /* Tom Claro / Fundo Nobre mapeado para Branco Marfim (antigo Ivory) */
+    --color-ivory: #F6F5F0;
+    --color-ivory-light: #FAF9F6;
+    --color-ivory-dark: #E6E4DD;
 
-    --color-charcoal: #1B1B1E;
-    --color-charcoal-soft: #2D2D32;
-    --color-muted: #6B7280;
-    --color-muted-light: #9CA3AF;
+    /* Tom de Texto / Neutro Escuro mapeado para Grafite (antigo Charcoal) */
+    --color-charcoal: #30353B;
+    --color-charcoal-soft: #434B53;
+    --color-muted: #646E79;
+    --color-muted-light: #949DA7;
 
-    --color-bg-main: #FDFBF7;
-    --color-bg-alt: #F7F4EE;
+    --color-bg-main: #F6F5F0;
+    --color-bg-alt: #ECEAE3;
     --color-white: #FFFFFF;
 
     /* Destaques Especiais */
     --color-whatsapp: #25D366;
     --color-whatsapp-hover: #1DA851;
     --color-whatsapp-glow: rgba(37, 211, 102, 0.35);
-    --color-gold: #C5A059;
+    --color-gold: #B5A188;
     --color-success: #10B981;
     --color-warning: #F59E0B;
     --color-danger: #EF4444;
@@ -53,11 +71,11 @@
     --spacing-4xl: 6rem;
 
     /* Sombras & Profundidade */
-    --shadow-subtle: 0 2px 8px rgba(27, 27, 30, 0.04);
-    --shadow-card: 0 10px 30px -10px rgba(55, 63, 81, 0.08);
-    --shadow-hover: 0 20px 40px -15px rgba(165, 87, 56, 0.16);
-    --shadow-elevated: 0 25px 50px -12px rgba(27, 27, 30, 0.18);
-    --shadow-glow: 0 0 25px var(--color-terracotta-glow);
+    --shadow-subtle: 0 2px 8px rgba(48, 53, 59, 0.04);
+    --shadow-card: 0 10px 30px -10px rgba(24, 36, 52, 0.08);
+    --shadow-hover: 0 20px 40px -15px rgba(181, 161, 136, 0.25);
+    --shadow-elevated: 0 25px 50px -12px rgba(24, 36, 52, 0.18);
+    --shadow-glow: 0 0 25px var(--color-champagne-glow);
 
     /* Raios de Borda */
     --radius-sm: 6px;

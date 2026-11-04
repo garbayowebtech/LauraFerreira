@@ -45,11 +45,8 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Breadcrumb -->
         <nav aria-label="Navegação estruturada" class="article-breadcrumb">
             <a href="/">Início</a> &gt; 
-            <a href="/artigos/">Artigos &amp; Orientações</a> &gt; 
-            <span>Terapias & TEA</span>
+            <a href="/artigos/">Artigos &amp; Orientações</a>
         </nav>
-
-        <span class="badge badge-terracotta article-category-badge">Terapias & TEA</span>
 
         <h1 class="article-single-title">
             AUTISMO E PLANOS DE SAÚDE: O QUE VOCÊ PRECISA SABER.
@@ -108,13 +105,13 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Nesses casos, reunir a documentação médica, solicitar os motivos da negativa por escrito e buscar orientação especializada pode ser fundamental para avaliar se a conduta da operadora está de acordo com a legislação e com as normas da ANS.</p>
 
-<h2>Garantir o tratamento é garantir desenvolvimento</h2>
+<h2>A continuidade do tratamento viabiliza o desenvolvimento</h2>
 
 <p>O tratamento da pessoa com Transtorno do Espectro Autista representa muito mais do que o acesso às terapias. Ele possibilita <strong>desenvolvimento, autonomia, inclusão e qualidade de vida</strong> em uma fase decisiva da vida do paciente.</p>
 
 <p>Nenhuma família deveria ter esse processo comprometido por limitações incompatíveis com a indicação médica ou por práticas que dificultem o acesso ao tratamento adequado.</p>
 
-<p>Se você estiver enfrentando uma situação como essa, procure orientação de um advogado especializado em Direito da Saúde. Uma análise individualizada pode ser essencial para identificar a melhor estratégia e garantir que o tratamento tenha continuidade de forma segura e adequada.</p>
+<p>Se você estiver enfrentando uma situação como essa, procure orientação de um advogado especializado em Direito da Saúde. Uma análise individualizada pode ser essencial para identificar a melhor estratégia e buscar que o tratamento tenha continuidade de forma segura e adequada.</p>
 
 <p><strong>Dra. Laura Ferreira</strong><br> Advogada especialista em Direito da Saúde<br> Instagram e demais canais: @lauraferreiraadv</p>
         </div>
@@ -123,18 +120,18 @@ require_once __DIR__ . '/../includes/header.php';
         <div class="article-cta-box">
             <div class="article-cta-box__inner">
                 <div>
-                    <span class="badge badge-terracotta" style="margin-bottom: 0.5rem;">Atendimento Especializado</span>
-                    <h3 style="color: var(--color-slate-dark); font-size: 1.35rem; margin-bottom: 0.5rem;">
+                    <span class="badge badge-terracotta" style="margin-bottom: 0.75rem;">Orientação Individual</span>
+                    <h3 style="color: var(--color-slate-dark); font-size: 1.4rem; margin-bottom: 0.6rem;">
                         Você ou sua família estão enfrentando esta situação?
                     </h3>
-                    <p style="color: #4B5563; font-size: 0.95rem; margin-bottom: 0;">
-                        A Dra. Laura Ferreira analisa a documentação médica e contratual para indicar a via mais célere e segura para a garantia dos seus direitos.
+                    <p style="color: #4B5563; font-size: 0.98rem; margin-bottom: 0;">
+                        A Dra. Laura Ferreira analisa a documentação médica e contratual para indicar a via mais célere e segura para a defesa dos seus direitos.
                     </p>
                 </div>
-                <div style="flex-shrink: 0;">
-                    <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura%20Ferreira.%20Li%20seu%20artigo%20sobre%20AUTISMO%20E%20PLANOS%20DE%20SAÚDE:%20O%20QUE%20VOCÊ%20PRECISA%20SABER.%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-                        <span>Falar no WhatsApp</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+                <div style="width: 100%; display: flex; justify-content: center;">
+                    <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura%20Ferreira.%20Li%20seu%20artigo%20sobre%20AUTISMO%20E%20PLANOS%20DE%20SAÚDE:%20O%20QUE%20VOCÊ%20PRECISA%20SABER.%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+                        <span>Falar com a Advogada</span>
                     </a>
                 </div>
             </div>
