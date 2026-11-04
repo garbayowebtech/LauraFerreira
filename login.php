@@ -122,12 +122,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .login-brand {
             text-align: center;
             margin-bottom: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
         }
 
         .login-logo {
-            max-height: 60px;
+            max-height: 72px;
             width: auto;
-            margin-bottom: 1rem;
+            display: block;
+            margin: 0 auto 1.25rem auto;
             filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
         }
 
@@ -236,7 +241,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <div class="login-card">
         <div class="login-brand">
-            <img src="/assets/logo_2.png" alt="Dra. Laura Ferreira Advocacia" class="login-logo">
+            <img src="/assets/logo_3.png" alt="Dra. Laura Ferreira Advocacia" class="login-logo">
             <h1>Painel do Blog</h1>
             <p>Gerenciamento de Conteúdo Jurídico</p>
         </div>

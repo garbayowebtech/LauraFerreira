@@ -295,7 +295,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $activeTab = 'tab-settings';
         $newEmail = strtolower(trim(filter_input(INPUT_POST, 'new_email', FILTER_SANITIZE_EMAIL) ?? ''));
         $confirmEmail = strtolower(trim(filter_input(INPUT_POST, 'confirm_new_email', FILTER_SANITIZE_EMAIL) ?? ''));
-        $currentPwd = trim($_POST['current_password'] ?? '');
+        $currentPwd = trim($_POST['current_password'] ?? $_POST['current_password_email'] ?? '');
 
         if (empty($newEmail) || empty($confirmEmail) || empty($currentPwd)) {
             $feedbackError = 'Preencha todos os campos para solicitar a alteração de login.';
@@ -343,8 +343,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $activeTab = 'tab-settings';
         $currentPwd = trim($_POST['current_password'] ?? '');
         $newPwd = trim($_POST['new_password'] ?? '');
-        $confirmPwd = trim($_POST['confirm_new_password'] ?? '');
-        $notifyEmail = strtolower(trim(filter_input(INPUT_POST, 'confirmation_email', FILTER_SANITIZE_EMAIL) ?? $currentAdminEmail));
+        $confirmPwd = trim($_POST['confirm_new_password'] ?? $_POST['confirm_password'] ?? '');
+        $notifyEmail = strtolower(trim(filter_input(INPUT_POST, 'confirmation_email', FILTER_SANITIZE_EMAIL) ?? filter_input(INPUT_POST, 'confirm_email_recipient', FILTER_SANITIZE_EMAIL) ?? $currentAdminEmail));
 
         if (empty($currentPwd) || empty($newPwd) || empty($confirmPwd)) {
             $feedbackError = 'Preencha a senha atual, a nova senha e a confirmação.';
@@ -640,8 +640,10 @@ if ($leadFiles) {
         }
 
         .header-logo {
-            height: 40px;
+            height: 42px;
             width: auto;
+            display: block;
+            object-fit: contain;
         }
 
         .header-title-box h1 {
@@ -1669,7 +1671,7 @@ if ($leadFiles) {
     <!-- Header Topbar -->
     <header class="admin-header">
         <div class="header-brand">
-            <img src="/assets/logo_2.png" alt="Dra. Laura Ferreira" class="header-logo">
+            <img src="/assets/logo_3.png" alt="Dra. Laura Ferreira" class="header-logo">
             <div class="header-title-box">
                 <h1>Painel CMS do Blog</h1>
                 <span>Advocacia em Direito Médico e da Saúde</span>
@@ -1681,9 +1683,6 @@ if ($leadFiles) {
                 <svg id="iconThemeSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
                 <span id="labelThemeToggle">Modo Escuro</span>
             </button>
-            <div class="tenant-pill" title="Isolamento de dados via multi-tenant">
-                <span>Tenant: <strong><?= htmlspecialchars(TENANT_ID) ?></strong></span>
-            </div>
             <a href="/artigos" target="_blank" class="btn-view-site">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                 <span>Ver Blog</span>
@@ -2106,7 +2105,7 @@ if ($leadFiles) {
 
                         <div class="form-group">
                             <label for="currentPassForEmail" class="form-label">Senha Atual (para validação) *</label>
-                            <input type="password" id="currentPassForEmail" name="current_password_email" class="form-input" placeholder="Digite sua senha atual" required>
+                            <input type="password" id="currentPassForEmail" name="current_password" class="form-input" placeholder="Digite sua senha atual" required>
                         </div>
 
                         <button type="submit" class="btn-save-post" style="width: 100%; padding: 0.85rem 1.25rem;">
@@ -2137,12 +2136,12 @@ if ($leadFiles) {
 
                         <div class="form-group">
                             <label for="confirmNewPasswordInput" class="form-label">Confirmar Nova Senha *</label>
-                            <input type="password" id="confirmNewPasswordInput" name="confirm_password" class="form-input" placeholder="Repita a nova senha" minlength="6" required>
+                            <input type="password" id="confirmNewPasswordInput" name="confirm_new_password" class="form-input" placeholder="Repita a nova senha" minlength="6" required>
                         </div>
 
                         <div class="form-group">
                             <label for="confirmEmailPassInput" class="form-label">E-mail para Receber a Confirmação *</label>
-                            <input type="email" id="confirmEmailPassInput" name="confirm_email_recipient" class="form-input" value="<?= htmlspecialchars($currentAdminEmail) ?>" required>
+                            <input type="email" id="confirmEmailPassInput" name="confirmation_email" class="form-input" value="<?= htmlspecialchars($currentAdminEmail) ?>" required>
                         </div>
 
                         <button type="submit" class="btn-save-post" style="width: 100%; padding: 0.85rem 1.25rem;">
