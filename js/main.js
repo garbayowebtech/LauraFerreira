@@ -132,30 +132,51 @@ function initFaqAccordion() {
     });
 }
 
-/* Helper: Rolagem Suave Personalizada Mais Lenta e Elegante (950ms) */
-function smoothScrollToY(targetY, duration = 950) {
+/* Helper: Rolagem Suave com Resposta Imediata (Sem Delay) */
+let activeScrollRafId = null;
+
+function cancelActiveSmoothScroll() {
+    if (activeScrollRafId !== null) {
+        cancelAnimationFrame(activeScrollRafId);
+        activeScrollRafId = null;
+    }
+}
+
+window.addEventListener('wheel', cancelActiveSmoothScroll, { passive: true });
+window.addEventListener('touchstart', cancelActiveSmoothScroll, { passive: true });
+
+function smoothScrollToY(targetY, duration = 500) {
+    cancelActiveSmoothScroll();
+
     const startY = window.pageYOffset || document.documentElement.scrollTop;
     const diff = targetY - startY;
     if (Math.abs(diff) < 2) return;
     const startTime = performance.now();
 
-    function easeInOutCubic(t) {
-        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    // Curva easeOutCubic: inicia o movimento instantaneamente no clique e desacelera suavemente no destino
+    function easeOutCubic(t) {
+        return 1 - Math.pow(1 - t, 3);
     }
 
     function scrollStep(currentTime) {
-        const elapsed = currentTime - startTime;
+        const elapsed = Math.max(0, currentTime - startTime);
         const progress = Math.min(elapsed / duration, 1);
-        const ease = easeInOutCubic(progress);
+        const ease = easeOutCubic(progress);
 
-        window.scrollTo(0, startY + diff * ease);
+        window.scrollTo({
+            top: startY + diff * ease,
+            left: 0,
+            behavior: 'instant'
+        });
 
         if (progress < 1) {
-            requestAnimationFrame(scrollStep);
+            activeScrollRafId = requestAnimationFrame(scrollStep);
+        } else {
+            activeScrollRafId = null;
         }
     }
 
-    requestAnimationFrame(scrollStep);
+    activeScrollRafId = requestAnimationFrame(scrollStep);
 }
 
 /* 4. IntersectionObserver para Revelação Suave (Animação mais lenta e fluida) */
@@ -198,7 +219,7 @@ function initScrollAnimations() {
     elements.forEach(el => observer.observe(el));
 }
 
-/* 5. Voltar ao Topo com Rolagem Mais Lenta */
+/* 5. Voltar ao Topo com Resposta Imediata */
 function initBackToTop() {
     const btn = document.querySelector('.back-to-top');
     if (!btn) return;
@@ -213,11 +234,11 @@ function initBackToTop() {
 
     btn.addEventListener('click', (e) => {
         e.preventDefault();
-        smoothScrollToY(0, 950);
+        smoothScrollToY(0, 500);
     });
 }
 
-/* 5.1 Links Âncora Internos com Rolagem Suave e Lenta */
+/* 5.1 Links Âncora Internos com Resposta Imediata */
 function initSmoothAnchorScroll() {
     const links = document.querySelectorAll('a[href^="#"], a[href^="/#"]');
     links.forEach(link => {
@@ -239,8 +260,10 @@ function initSmoothAnchorScroll() {
                     e.preventDefault();
                     const header = document.querySelector('.site-header');
                     const headerHeight = header ? header.offsetHeight : 80;
-                    const targetY = target.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - (headerHeight - 8);
-                    smoothScrollToY(Math.max(0, targetY), 900);
+                    const targetY = target === document.getElementById('hero')
+                        ? 0
+                        : target.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - (headerHeight - 8);
+                    smoothScrollToY(Math.max(0, targetY), 500);
 
                     if (history.pushState) {
                         history.pushState(null, null, hash);

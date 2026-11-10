@@ -9,13 +9,28 @@ if (verificar_sessao_admin()) {
     exit;
 }
 
+if (!headers_sent()) {
+    header('X-Robots-Tag: noindex, nofollow');
+    header('X-Frame-Options: DENY');
+}
+
 $errorMessage = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = trim(filter_input(INPUT_POST, 'email', FILTER_SANITIZE_EMAIL) ?? '');
     $password = trim($_POST['password'] ?? '');
 
-    if (empty($email) || empty($password)) {
+    // Proteção contra força bruta (limite de 5 tentativas por janela de 10 minutos)
+    $now = time();
+    if (!isset($_SESSION['login_attempts'])) {
+        $_SESSION['login_attempts'] = ['count' => 0, 'first_at' => $now];
+    } elseif ($now - ($_SESSION['login_attempts']['first_at'] ?? 0) > 600) {
+        $_SESSION['login_attempts'] = ['count' => 0, 'first_at' => $now];
+    }
+
+    if (($_SESSION['login_attempts']['count'] ?? 0) >= 5) {
+        $errorMessage = 'Muitas tentativas de login. Aguarde alguns minutos antes de tentar novamente.';
+    } elseif (empty($email) || empty($password)) {
         $errorMessage = 'Por favor, preencha o e-mail e a senha.';
     } else {
         $authenticated = false;
@@ -39,10 +54,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         if ($authenticated) {
+            unset($_SESSION['login_attempts']);
             iniciar_sessao_admin($email);
             header('Location: /admin');
             exit;
         } else {
+            $_SESSION['login_attempts']['count'] = ($_SESSION['login_attempts']['count'] ?? 0) + 1;
             $errorMessage = 'E-mail ou senha incorretos. Verifique suas credenciais.';
         }
     }
@@ -53,6 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Painel CMS • Dra. Laura Ferreira Advocacia</title>
     <link rel="icon" href="/assets/logo_1.png" type="image/png">
     

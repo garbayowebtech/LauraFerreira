@@ -58,7 +58,8 @@ function supabase_request(string $endpoint, string $method = 'GET', $data = null
     curl_setopt($ch, CURLOPT_CUSTOMREQUEST, $method);
     curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-    curl_setopt($ch, CURLOPT_TIMEOUT, 12);
+    curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 4);
+    curl_setopt($ch, CURLOPT_TIMEOUT, $method === 'GET' ? 6 : 12);
     curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, true);
     
     if ($data !== null && in_array($method, ['POST', 'PATCH', 'PUT'])) {
@@ -88,12 +89,15 @@ function supabase_get(string $table, array $params = [], ?string $cacheKey = nul
     }
     
     // Verifica cache se informado
-    if ($cacheKey && is_dir(SUPABASE_CACHE_DIR)) {
+    if ($cacheKey) {
         $cacheFile = SUPABASE_CACHE_DIR . '/' . md5($cacheKey) . '.json';
         if (file_exists($cacheFile) && (time() - filemtime($cacheFile) < SUPABASE_CACHE_TTL)) {
             $cached = @file_get_contents($cacheFile);
-            if ($cached) {
-                return json_decode($cached, true);
+            if ($cached !== false) {
+                $decoded = json_decode($cached, true);
+                if (is_array($decoded)) {
+                    return $decoded;
+                }
             }
         }
     }
@@ -197,18 +201,34 @@ function supabase_upload_storage(string $bucket, string $remotePath, string $fil
 }
 
 /**
- * Sessão Administrativa do CMS
+ * Sessão Administrativa do CMS com Cookies Seguros (HttpOnly & SameSite)
  */
-function verificar_sessao_admin(): bool {
+function iniciar_ou_retomar_sessao_segura(): void {
     if (session_status() === PHP_SESSION_NONE) {
+        if (!headers_sent()) {
+            $isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+                || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+            session_set_cookie_params([
+                'lifetime' => 0,
+                'path' => '/',
+                'secure' => $isHttps,
+                'httponly' => true,
+                'samesite' => 'Lax'
+            ]);
+        }
         session_start();
     }
+}
+
+function verificar_sessao_admin(): bool {
+    iniciar_ou_retomar_sessao_segura();
     return !empty($_SESSION['laura_admin_authenticated']);
 }
 
 function iniciar_sessao_admin(string $userEmail = 'admin@lauraferreira.adv.br'): void {
-    if (session_status() === PHP_SESSION_NONE) {
-        session_start();
+    iniciar_ou_retomar_sessao_segura();
+    if (!headers_sent()) {
+        @session_regenerate_id(true);
     }
     $_SESSION['laura_admin_authenticated'] = true;
     $_SESSION['laura_admin_user'] = $userEmail;
@@ -216,12 +236,12 @@ function iniciar_sessao_admin(string $userEmail = 'admin@lauraferreira.adv.br'):
 }
 
 function encerrar_sessao_admin(): void {
-    if (session_status() === PHP_SESSION_NONE) {
-        session_start();
+    iniciar_ou_retomar_sessao_segura();
+    $_SESSION = [];
+    if (ini_get('session.use_cookies') && !headers_sent()) {
+        $params = session_get_cookie_params();
+        setcookie(session_name(), '', time() - 42000, $params['path'], $params['domain'], $params['secure'], $params['httponly']);
     }
-    unset($_SESSION['laura_admin_authenticated']);
-    unset($_SESSION['laura_admin_user']);
-    unset($_SESSION['laura_admin_login_time']);
     session_destroy();
 }
 
@@ -234,7 +254,7 @@ function obter_credenciais_admin(): array {
     $default = [
         'emails' => ['admin@lauraferreira.adv.br', 'lauraferreraadv@gmail.com'],
         'primary_email' => 'admin@lauraferreira.adv.br',
-        'password_hash' => password_hash('laura@2026', PASSWORD_DEFAULT),
+        'password_hash' => '',
         'updated_at' => null
     ];
 
@@ -248,6 +268,7 @@ function obter_credenciais_admin(): array {
         }
     }
 
+    $default['password_hash'] = password_hash('laura@2026', PASSWORD_DEFAULT);
     return $default;
 }
 

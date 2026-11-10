@@ -1,3 +1,11 @@
 .git
 .gitignore
-README.md
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+.vscode
+.idea
+data/.cache/*

@@ -7,8 +7,9 @@
 $pageTitle = "Plano Negou Cirurgia ou Exame? Saiba Como Agir e Reverter na Justiça | Dra. Laura Ferreira";
 $pageDescription = "Teve cirurgia, exame ou internação negada pelo plano de saúde? Veja como pleitear uma liminar de urgência na Justiça para a realização do seu tratamento.";
 $pageKeywords = "plano negou cirurgia, negativa de cobertura plano de saúde, liminar contra plano de saúde, negativa de stent prótese, advogado direito médico rio de janeiro";
-$canonicalUrl = "https://lauraferreira.adv.br/artigos/plano-negou-cirurgia.php";
+$canonicalUrl = "https://lauraferreira.adv.br/artigos/plano-negou-cirurgia";
 $ogImage = "https://lauraferreira.adv.br/assets/hero-bg.webp";
+$ogType = "article";
 
 require_once __DIR__ . '/../includes/header.php';
 ?>

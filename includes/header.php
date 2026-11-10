@@ -4,11 +4,21 @@
  * Header Template, SEO Meta Tags & Schema.org JSON-LD
  */
 
+if (!headers_sent()) {
+    header('X-Content-Type-Options: nosniff');
+    header('X-Frame-Options: SAMEORIGIN');
+    header('Referrer-Policy: strict-origin-when-cross-origin');
+    header('Permissions-Policy: geolocation=(), microphone=(), camera=()');
+}
+
+$cleanUriPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $pageTitle = $pageTitle ?? "Dra. Laura Ferreira | Advogada Especialista em Direito Médico e da Saúde no Rio de Janeiro e Brasil";
 $pageDescription = $pageDescription ?? "Especialista em Direito Médico e da Saúde: liminares de urgência para negativas de cirurgias, medicamentos de alto custo pelo SUS/planos e erro médico. Atendimento no Rio de Janeiro e em todo o Brasil.";
 $pageKeywords = $pageKeywords ?? "direito médico, direito da saúde, advogada direito médico rio de janeiro, liminar plano de saúde, negativa cirurgia, medicamento alto custo SUS, erro médico indenização, autismo método ABA plano, Dra Laura Ferreira";
-$canonicalUrl = $canonicalUrl ?? "https://lauraferreira.adv.br" . ($_SERVER['REQUEST_URI'] ?? '');
+$canonicalUrl = $canonicalUrl ?? ("https://lauraferreira.adv.br" . ($cleanUriPath === '/index.php' ? '/' : $cleanUriPath));
 $ogImage = $ogImage ?? "https://lauraferreira.adv.br/assets/logo_1.png";
+$ogType = $ogType ?? "website";
+$isHomePage = ($cleanUriPath === '/' || $cleanUriPath === '/index.php');
 
 if (!function_exists('asset_version')) {
     function asset_version($relPath) {
@@ -37,21 +47,27 @@ if (!function_exists('asset_version')) {
 
     <!-- Open Graph / Redes Sociais & WhatsApp -->
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="<?= htmlspecialchars($ogType) ?>">
     <meta property="og:title" content="<?= htmlspecialchars($pageTitle) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($pageDescription) ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl) ?>">
     <meta property="og:site_name" content="Dra. Laura Ferreira - Direito Médico e da Saúde">
     <meta property="og:image" content="<?= htmlspecialchars($ogImage) ?>">
-    <meta property="og:image:width" content="500">
-    <meta property="og:image:height" content="500">
-    <meta property="og:image:alt" content="Logotipo Dra. Laura Ferreira - Direito Médico e da Saúde">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:alt" content="<?= htmlspecialchars($pageTitle) ?>">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?= htmlspecialchars($pageTitle) ?>">
     <meta name="twitter:description" content="<?= htmlspecialchars($pageDescription) ?>">
     <meta name="twitter:image" content="<?= htmlspecialchars($ogImage) ?>">
+
+    <?php if ($isHomePage): ?>
+    <!-- Preload das Imagens Críticas (LCP) da Primeira Dobra -->
+    <link rel="preload" as="image" href="/assets/laura_1.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/hero-bg.webp">
+    <?php endif; ?>
 
     <!-- Tipografia Google Fonts (Preconnect para carregamento ultrarrápido) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,8 +123,16 @@ if (!function_exists('asset_version')) {
         }
       ],
       "sameAs": [
-        "https://www.instagram.com/lauraferreiraadv/"
+        "https://www.instagram.com/lauraferreiraadv/",
+        "https://share.google/nFWId8cEkphrF54Nc"
       ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "bestRating": "5",
+        "worstRating": "1",
+        "reviewCount": "4"
+      },
       "areaServed": [
         {
           "@type": "State",
@@ -150,7 +174,7 @@ if (!function_exists('asset_version')) {
     <header class="site-header" id="navbar">
         <div class="container">
             <a href="/" class="header-brand" aria-label="Página Inicial Dra. Laura Ferreira">
-                <img src="/assets/logo_1.png" alt="Logotipo Dra. Laura Ferreira" class="brand-logo-img">
+                <img src="/assets/logo_1.png" alt="Logotipo Dra. Laura Ferreira" class="brand-logo-img" width="64" height="48" decoding="async">
                 <div class="brand-info">
                     <span class="brand-name">LAURA FERREIRA</span>
                     <span class="brand-subtitle">ADVOCACIA ESPECIALIZADA EM SAÚDE</span>
@@ -189,7 +213,7 @@ if (!function_exists('asset_version')) {
     <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu de Navegação Principal" aria-hidden="true">
         <div class="mobile-drawer__header">
             <a href="/" class="brand--drawer">
-                <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="brand__logo">
+                <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="brand__logo" width="56" height="42" loading="lazy" decoding="async">
                 <div>
                     <span class="brand__title">LAURA FERREIRA</span>
                     <span class="brand__subtitle">ADVOCACIA ESPECIALIZADA EM SAÚDE</span>
@@ -287,6 +311,19 @@ if (!function_exists('asset_version')) {
                     <div class="mobile-nav-text">
                         <strong>Como Funciona</strong>
                         <span>Passo a passo até a liminar</span>
+                    </div>
+                    <span class="mobile-nav-arrow">›</span>
+                </a>
+
+                <a href="/#depoimentos" class="mobile-nav-item">
+                    <span class="mobile-nav-icon">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </span>
+                    <div class="mobile-nav-text">
+                        <strong>Avaliações</strong>
+                        <span>Classificação 5.0 no Google</span>
                     </div>
                     <span class="mobile-nav-arrow">›</span>
                 </a>

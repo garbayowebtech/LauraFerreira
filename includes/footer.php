@@ -6,7 +6,7 @@
             <div class="footer-top-grid">
                 <!-- Coluna 1: Marca & Propósito -->
                 <div class="footer-col">
-                    <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="footer-brand-logo">
+                    <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="footer-brand-logo" width="96" height="72" loading="lazy" decoding="async">
                     <h3 style="font-size: 1.25rem; color: var(--color-white); margin-bottom: 0.5rem;">Dra. Laura Ferreira</h3>
                     <p class="footer-desc">
                         Advocacia de excelência e humanizada com dedicação exclusiva ao Direito Médico e da Saúde. Defendendo vidas, dignidade e o acesso pleno a tratamentos médicos em todo o Brasil.
@@ -42,6 +42,7 @@
                         <li><a href="/#sobre" class="footer-link">Sobre a Dra. Laura</a></li>
                         <li><a href="/#triagem" class="footer-link">Pré-Avaliação Interativa</a></li>
                         <li><a href="/#como-funciona" class="footer-link">Etapas do Atendimento</a></li>
+                        <li><a href="/#depoimentos" class="footer-link">Avaliações no Google</a></li>
                         <li><a href="/#faq" class="footer-link">Perguntas Frequentes</a></li>
                         <li><a href="/#artigos" class="footer-link">Artigos e Guias</a></li>
                         <li><a href="/politica-de-cookies" class="footer-link">Política de Cookies & LGPD</a></li>

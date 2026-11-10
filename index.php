@@ -69,7 +69,7 @@ require_once __DIR__ . '/includes/header.php';
 <section class="hero-section" id="hero">
     <!-- Imagem de Fundo Neutra que Remete a Direito & Justiça -->
     <div class="hero-bg-container">
-        <img src="/assets/hero-bg.webp" alt="Interior arquitetônico clássico de tribunal de justiça com balança ao fundo" class="hero-bg-img" width="1920" height="1080">
+        <img src="/assets/hero-bg.webp" alt="Interior arquitetônico clássico de tribunal de justiça com balança ao fundo" class="hero-bg-img" width="1920" height="1080" fetchpriority="high" decoding="async">
         <div class="hero-overlay"></div>
     </div>
 
@@ -107,7 +107,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="hero-visual-col reveal active">
                 <div class="hero-image-wrapper">
                     <div class="hero-image-frame">
-                        <img src="/assets/laura_1.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="hero-lawyer-img" width="500" height="500">
+                        <img src="/assets/laura_1.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="hero-lawyer-img" width="500" height="500" fetchpriority="high" decoding="async">
                     </div>
                 </div>
             </div>
@@ -168,7 +168,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==============================================================================
      SEÇÃO 3: ÁREAS DE ATUAÇÃO ESPECIALIZADAS (6 CARDS INTERATIVOS)
      ============================================================================== -->
-<section class="section" id="areas">
+<section class="section section-deco-blue" id="areas">
     <div class="container">
         <div class="section-header reveal">
             <span class="badge badge-terracotta section-tag">Especialidades Jurídicas</span>
@@ -708,7 +708,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="about-frame-wrapper">
                     <div class="about-frame-accent"></div>
                     <div class="about-frame">
-                        <img src="/assets/laura_2.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="about-frame-img" width="1500" height="1500">
+                        <img src="/assets/laura_2.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="about-frame-img" width="1500" height="1500" loading="lazy" decoding="async">
                         <div class="about-frame-caption">
                             <span class="about-caption-name">Dra. Laura Ferreira</span>
                             <span class="about-caption-oab">Direito Médico & da Saúde • OAB/RJ</span>
@@ -789,7 +789,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==============================================================================
      SEÇÃO 6: COMO FUNCIONA O ATENDIMENTO (4 PASSOS)
      ============================================================================== -->
-<section class="section" id="como-funciona">
+<section class="section section-deco-blue deco-cont-bottom" id="como-funciona">
     <!-- Linha Decorativa SVG na Borda Esquerda (Fade no topo e continuidade na base) -->
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
@@ -879,7 +879,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==============================================================================
      SEÇÃO 7: DESTAQUE EDUCATIVO: LIMINAR NA SAÚDE
      ============================================================================== -->
-<section class="section" style="padding-top: 0;">
+<section class="section section-deco-blue deco-cont-top" style="padding-top: 0;">
     <!-- Linha Decorativa SVG na Borda Esquerda (Continuidade da seção acima e fade suave na base) -->
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
@@ -921,59 +921,120 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ==============================================================================
-     SEÇÃO 8: DEPOIMENTOS DE CLIENTES
+     SEÇÃO 8: AVALIAÇÕES E DEPOIMENTOS DE CLIENTES
      ============================================================================== -->
-<?php if (false): // Ocultado temporariamente até inclusão de avaliações reais ?>
 <section class="section section-alt" id="depoimentos">
     <div class="container">
         <div class="section-header reveal">
-            <span class="badge badge-slate section-tag">Reconhecimento & Confiança</span>
-            <h2>Relatos de Quem Teve Seu Direito Restabelecido</h2>
+            <span class="badge badge-slate section-tag">Reconhecimento &amp; Confiança</span>
+            <h2>O Que Nossos Clientes Dizem</h2>
             <p>
-                A satisfação e o alívio de famílias que puderam contar com uma atuação técnica, ética e resolutiva em momentos de angústia. *(Nomes preservados em respeito ao sigilo profissional e normas da OAB)*.
+                Avaliações registradas espontaneamente no Google por quem confiou na atuação técnica, transparente e humanizada da Dra. Laura Ferreira.
             </p>
         </div>
 
         <div class="testimonials-grid mobile-carousel" id="carouselTestimonials">
             
+            <!-- Avaliação 1: Victor Tulyn -->
             <div class="testimonial-card reveal">
-                <div class="testimonial-stars">★★★★★</div>
+                <div class="testimonial-header">
+                    <div class="testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">★★★★★</div>
+                    <span class="google-badge-pill" title="Avaliação verificada no Google">
+                        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                        </svg>
+                        <span>Google</span>
+                    </span>
+                </div>
                 <p class="testimonial-quote">
-                    "O plano de saúde negou a prótese necessária para a cirurgia da coluna da minha mãe a poucos dias da internação. Estávamos em desespero. A Dra. Laura atuou no plantão judicial com máxima agilidade e a liminar foi deferida. Minha mãe operou e está ótima!"
+                    &ldquo;Fui muito bem atendido pela Dra. Laura! Desde o primeiro contato, foi muito atenciosa, educada e prestativa. Teve paciência para ouvir e esclarecer todas as minhas dúvidas, sempre passando muita confiança. Fiquei muito satisfeito com o atendimento e só tenho a agradecer. Recomendo muito!&rdquo;
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">VT</div>
+                    <div class="author-details">
+                        <strong>Victor Tulyn</strong>
+                        <span>Avaliação 5 estrelas • Google Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Avaliação 2: Rayane Dias -->
+            <div class="testimonial-card reveal">
+                <div class="testimonial-header">
+                    <div class="testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">★★★★★</div>
+                    <span class="google-badge-pill" title="Avaliação verificada no Google">
+                        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                        </svg>
+                        <span>Google</span>
+                    </span>
+                </div>
+                <p class="testimonial-quote">
+                    &ldquo;Minha experiência com a Dra. Laura tem sido muito positiva. É uma profissional atenciosa, dedicada e comprometida com os direitos de seus clientes. Tem demonstrado profissionalismo, responsabilidade e cuidado, sempre buscando defender meus interesses da melhor maneira possível. É muito importante poder contar com uma advogada que transmite confiança e segurança em um momento tão delicado. Sou grata por toda a assistência e dedicação até aqui. Recomendo seu trabalho!&rdquo;
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RD</div>
+                    <div class="author-details">
+                        <strong>Rayane Dias</strong>
+                        <span>Avaliação 5 estrelas • Google Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Avaliação 3: Ana Beatriz Tavares -->
+            <div class="testimonial-card reveal">
+                <div class="testimonial-header">
+                    <div class="testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">★★★★★</div>
+                    <span class="google-badge-pill" title="Avaliação verificada no Google">
+                        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                        </svg>
+                        <span>Google</span>
+                    </span>
+                </div>
+                <p class="testimonial-quote">
+                    &ldquo;Minha experiência foi excelente! Fiquei muito satisfeita com o atendimento, desde o primeiro contato até o esclarecimento das minhas dúvidas. Fui muito bem recebida, com atenção, paciência e profissionalismo. Tudo foi explicado de forma clara, transmitindo segurança e confiança. É muito bom encontrar profissionais que realmente demonstram conhecimento, dedicação e cuidado com quem está sendo atendido. Saí muito satisfeita e com a certeza de que fiz uma ótima escolha. Recomendo de olhos fechados!&rdquo;
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AB</div>
+                    <div class="author-details">
+                        <strong>Ana Beatriz Tavares</strong>
+                        <span>Avaliação 5 estrelas • Google Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Avaliação 4: Magno Santos -->
+            <div class="testimonial-card reveal">
+                <div class="testimonial-header">
+                    <div class="testimonial-stars" aria-label="Avaliação 5 de 5 estrelas">★★★★★</div>
+                    <span class="google-badge-pill" title="Avaliação verificada no Google">
+                        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                        </svg>
+                        <span>Google</span>
+                    </span>
+                </div>
+                <p class="testimonial-quote">
+                    &ldquo;A doutora Laura é uma profissional de altíssimo gabarito, no nosso caso, ela nos mantém atualizados de todas as etapas do processo, explicando de forma simples as partes complexas. Indico para todos.&rdquo;
                 </p>
                 <div class="testimonial-author">
                     <div class="author-avatar">MS</div>
                     <div class="author-details">
-                        <strong>Mariana S.</strong>
-                        <span>Cirurgia e Prótese de Coluna • Rio de Janeiro/RJ</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="testimonial-card reveal">
-                <div class="testimonial-stars">★★★★★</div>
-                <p class="testimonial-quote">
-                    "Meu filho foi diagnosticado com TEA e o convênio limitava a fonoaudiologia e o método ABA a pouquíssimas sessões mensais. A Dra. Laura explicou tudo com muita sensibilidade e conduziu todo o processo que possibilitou a cobertura integral de todas as terapias indicadas."
-                </p>
-                <div class="testimonial-author">
-                    <div class="author-avatar">RF</div>
-                    <div class="author-details">
-                        <strong>Rodrigo F.</strong>
-                        <span>Tratamento Multidisciplinar Autismo • Niterói/RJ</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="testimonial-card reveal">
-                <div class="testimonial-stars">★★★★★</div>
-                <p class="testimonial-quote">
-                    "Minha medicação oncológica de alto custo havia sido negada sob a alegação de estar fora do rol da ANS. Graças à intervenção rápida da Dra. Laura Ferreira, o medicamento foi liberado integralmente pelo plano e pude continuar meu tratamento com tranquilidade."
-                </p>
-                <div class="testimonial-author">
-                    <div class="author-avatar">CL</div>
-                    <div class="author-details">
-                        <strong>Carla L.</strong>
-                        <span>Medicamento Oncológico • Atendimento Nacional</span>
+                        <strong>Magno Santos</strong>
+                        <span>Avaliação 5 estrelas • Google Reviews</span>
                     </div>
                 </div>
             </div>
@@ -982,18 +1043,35 @@ require_once __DIR__ . '/includes/header.php';
 
         <!-- Indicadores / Dots do carrossel mobile -->
         <div class="carousel-dots" data-target="carouselTestimonials" aria-label="Navegação dos relatos de clientes">
-            <button type="button" class="carousel-dot active" data-index="0" aria-label="Depoimento 1"></button>
-            <button type="button" class="carousel-dot" data-index="1" aria-label="Depoimento 2"></button>
-            <button type="button" class="carousel-dot" data-index="2" aria-label="Depoimento 3"></button>
+            <button type="button" class="carousel-dot active" data-index="0" aria-label="Avaliação 1"></button>
+            <button type="button" class="carousel-dot" data-index="1" aria-label="Avaliação 2"></button>
+            <button type="button" class="carousel-dot" data-index="2" aria-label="Avaliação 3"></button>
+            <button type="button" class="carousel-dot" data-index="3" aria-label="Avaliação 4"></button>
+        </div>
+
+        <!-- Botão CTA para o perfil e todas as avaliações no Google -->
+        <div class="testimonials-footer reveal">
+            <a href="https://share.google/nFWId8cEkphrF54Nc" target="_blank" rel="noopener noreferrer" class="btn-google-verified" aria-label="Ver perfil completo e todas as avaliações no Google">
+                <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                    <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                    <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                    <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                </svg>
+                <div class="btn-google-text">
+                    <strong>Ver perfil e todas as avaliações no Google</strong>
+                    <span>Classificação 5.0 estrelas ★★★★★ • Perfil Oficial Verificado</span>
+                </div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
         </div>
     </div>
 </section>
-<?php endif; ?>
 
 <!-- ==============================================================================
      SEÇÃO 9: PERGUNTAS FREQUENTES (FAQ COM ACCORDION)
      ============================================================================== -->
-<section class="section" id="faq">
+<section class="section section-deco-blue" id="faq">
     <!-- Linha Decorativa SVG na Borda Esquerda (5px desktop / 2.5px mobile) -->
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
@@ -1283,7 +1361,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==============================================================================
      SEÇÃO 11: CONTATO DIRETO & FORMULÁRIO
      ============================================================================== -->
-<section class="section" id="contato">
+<section class="section section-deco-blue" id="contato">
     <!-- Linha Decorativa SVG na Borda Esquerda (5px desktop / 2.5px mobile) -->
     <svg class="section-left-line" viewBox="0 0 5 100" preserveAspectRatio="none" aria-hidden="true">
         <defs>
@@ -1379,6 +1457,7 @@ require_once __DIR__ . '/includes/header.php';
 
                 <form id="contactForm">
                     <input type="hidden" name="triage_case" id="triageHiddenCase" value="">
+                    <input type="text" name="website" value="" style="display:none !important" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                     <div class="form-group">
                         <label for="formName" class="form-label">Seu Nome Completo *</label>

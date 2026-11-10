@@ -10,6 +10,17 @@ if (!verificar_sessao_admin()) {
     exit;
 }
 
+if (!headers_sent()) {
+    header('X-Robots-Tag: noindex, nofollow');
+    header('Cache-Control: no-store, no-cache, must-revalidate');
+}
+
+// Token CSRF da sessão administrativa
+if (empty($_SESSION['laura_csrf_token'])) {
+    $_SESSION['laura_csrf_token'] = bin2hex(random_bytes(32));
+}
+$csrfToken = $_SESSION['laura_csrf_token'];
+
 // Ações de Logout
 if (isset($_GET['action']) && $_GET['action'] === 'logout') {
     encerrar_sessao_admin();
@@ -109,7 +120,13 @@ if (isset($_GET['action']) && $_GET['action'] === 'confirm_change' && !empty($_G
 // PROCESSAMENTO DE FORMULÁRIOS
 // ==============================================================================
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $action = $_POST['action'] ?? '';
+    $submittedCsrf = (string)($_POST['csrf_token'] ?? '');
+    if (!hash_equals($csrfToken, $submittedCsrf)) {
+        $feedbackError = 'Sessão expirada ou token de segurança inválido. Atualize a página e tente novamente.';
+        $action = '';
+    } else {
+        $action = $_POST['action'] ?? '';
+    }
 
     // 1. SALVAR / EDITAR ARTIGO (PUBLICADO OU RASCUNHO)
     if ($action === 'save_post') {
@@ -133,13 +150,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $file = $_FILES['capa_upload'];
             $ext = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
             $allowed = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
+            $imgInfo = @getimagesize($file['tmp_name']);
+            $allowedMimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
             
-            if (in_array($ext, $allowed)) {
-                $fileName = 'capa_' . time() . '_' . substr(md5(uniqid()), 0, 8) . '.' . $ext;
+            if (in_array($ext, $allowed, true) && $imgInfo && in_array($imgInfo['mime'] ?? '', $allowedMimes, true)) {
+                $fileName = 'capa_' . time() . '_' . substr(md5(uniqid('', true)), 0, 8) . '.' . $ext;
                 $remotePath = TENANT_ID . '/' . $fileName;
                 
                 // Tenta Supabase Storage
-                $uploadedUrl = supabase_upload_storage('cms-uploads', $remotePath, $file['tmp_name'], $file['type']);
+                $uploadedUrl = supabase_upload_storage('cms-uploads', $remotePath, $file['tmp_name'], $imgInfo['mime']);
                 
                 if ($uploadedUrl) {
                     $imagemCapa = $uploadedUrl;
@@ -583,6 +602,7 @@ if ($leadFiles) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Painel CMS • Dra. Laura Ferreira</title>
     <link rel="icon" href="/assets/logo_1.png" type="image/png">
     
@@ -1793,6 +1813,7 @@ if ($leadFiles) {
                                     
                                     <?php if (!empty($p['id']) && strpos($p['id'], 'local-') === false): ?>
                                         <form method="POST" action="/admin" onsubmit="return confirm('Deseja realmente excluir este artigo?');">
+                                            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                                             <input type="hidden" name="action" value="delete_post">
                                             <input type="hidden" name="from_tab" value="tab-articles">
                                             <input type="hidden" name="post_id" value="<?= htmlspecialchars($p['id']) ?>">
@@ -1870,6 +1891,7 @@ if ($leadFiles) {
                                         
                                         <?php if (!empty($p['id'])): ?>
                                             <form method="POST" action="/admin" onsubmit="return confirm('Deseja realmente excluir este rascunho?');">
+                                                <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                                                 <input type="hidden" name="action" value="delete_post">
                                                 <input type="hidden" name="from_tab" value="tab-drafts">
                                                 <input type="hidden" name="post_id" value="<?= htmlspecialchars($p['id']) ?>">
@@ -1894,6 +1916,7 @@ if ($leadFiles) {
                 <h2 id="formTitleText" style="font-size: 1.35rem; margin: 0 0 1.5rem; color: #F6F5F0;">Publicar Novo Artigo</h2>
 
                 <form method="POST" action="/admin" enctype="multipart/form-data" id="articleForm">
+                    <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                     <input type="hidden" name="action" value="save_post">
                     <input type="hidden" name="post_id" id="fieldPostId" value="">
                     <!-- Slug da URL gerado automaticamente (oculto para evitar confusões) -->
@@ -2060,6 +2083,7 @@ if ($leadFiles) {
 
                     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
                         <form method="POST" action="/admin" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;">
+                            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                             <input type="hidden" name="action" value="confirm_credential_change">
                             <input type="text" name="confirmation_code" class="form-input" placeholder="Código de 6 dígitos" maxlength="6" required style="width: 190px; font-weight: 700; letter-spacing: 0.15em; text-align: center;">
                             <button type="submit" class="btn-save-post" style="padding: 0.78rem 1.4rem;">
@@ -2068,6 +2092,7 @@ if ($leadFiles) {
                         </form>
 
                         <form method="POST" action="/admin" style="display: inline;">
+                            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                             <input type="hidden" name="action" value="cancel_credential_change">
                             <button type="submit" class="btn-action btn-action-delete" style="padding: 0.78rem 1.15rem;">
                                 Cancelar Solicitação
@@ -2086,6 +2111,7 @@ if ($leadFiles) {
                     </p>
 
                     <form method="POST" action="/admin">
+                        <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                         <input type="hidden" name="action" value="request_email_change">
 
                         <div class="form-group">
@@ -2122,6 +2148,7 @@ if ($leadFiles) {
                     </p>
 
                     <form method="POST" action="/admin">
+                        <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken) ?>">
                         <input type="hidden" name="action" value="request_password_change">
 
                         <div class="form-group">

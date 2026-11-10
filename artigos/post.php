@@ -5,7 +5,7 @@
  */
 require_once __DIR__ . '/../php/supabase.php';
 
-$slug = trim($_GET['slug'] ?? '');
+$slug = preg_replace('/[^a-zA-Z0-9_-]/', '', trim($_GET['slug'] ?? ''));
 if (empty($slug)) {
     header('Location: /artigos');
     exit;
@@ -106,23 +106,38 @@ if (!$post && isset($fallbackArticles[$slug])) {
     $post = $fallbackArticles[$slug];
 }
 
-// 3. Fallback estático
-$staticFile = __DIR__ . '/' . $slug . '.php';
+// 3. Fallback estático ou enriquecimento com conteúdo integral do arquivo estático
+$staticFile = __DIR__ . '/' . basename($slug) . '.php';
 if (!$post && file_exists($staticFile)) {
     require $staticFile;
     exit;
 }
 
+if ($post && file_exists($staticFile)) {
+    $rawStatic = @file_get_contents($staticFile);
+    if ($rawStatic && preg_match('/<div class="article-single-content">(.*?)<\/div>\s*<!-- Caixa de Apoio/s', $rawStatic, $m)) {
+        // Remove a assinatura duplicada do final do bloco estático, pois post.php já renderiza a assinatura
+        $fullStaticHtml = preg_replace('/<p><strong>Laura Ferreira Machado Silva<\/strong>.*?<\/p>/s', '', trim($m[1]));
+        if (mb_strlen($fullStaticHtml) > mb_strlen($post['conteudo'] ?? '')) {
+            $post['conteudo'] = trim($fullStaticHtml);
+        }
+    }
+}
+
 // 4. Se não encontrou, redireciona para a listagem
 if (!$post) {
+    http_response_code(404);
     header('Location: /artigos');
     exit;
 }
 
-$pageTitle = htmlspecialchars($post['titulo']) . " | Dra. Laura Ferreira";
-$pageDescription = htmlspecialchars($post['subtitulo'] ?? 'Artigo informativo sobre Direito Médico e da Saúde pela Dra. Laura Ferreira.');
+$pageTitle = ($post['titulo'] ?? 'Artigo') . " | Dra. Laura Ferreira";
+$pageDescription = $post['subtitulo'] ?? 'Artigo informativo sobre Direito Médico e da Saúde pela Dra. Laura Ferreira.';
+$pageKeywords = !empty($post['palavras_chave']) ? $post['palavras_chave'] : "direito médico, direito da saúde, plano de saúde, Dra Laura Ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/" . urlencode($slug);
-$ogImage = !empty($post['imagem_capa']) ? $post['imagem_capa'] : "https://lauraferreira.adv.br/assets/logo_1.png";
+$rawCover = !empty($post['imagem_capa']) ? $post['imagem_capa'] : "/assets/logo_1.png";
+$ogImage = (strpos($rawCover, 'http') === 0) ? $rawCover : ("https://lauraferreira.adv.br" . $rawCover);
+$ogType = "article";
 $categoriaNome = $catMap[$post['categoria_slug'] ?? ''] ?? 'Direito da Saúde';
 
 // ==============================================================================
@@ -220,14 +235,18 @@ $relatedPosts = recomendarArtigosPorPalavrasChave($post, $allArticles, 3);
 require_once __DIR__ . '/../includes/header.php';
 ?>
 
-<!-- Schema.org Article JSON-LD -->
+<!-- Schema.org Article & BreadcrumbList JSON-LD -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": <?= json_encode($canonicalUrl, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>
+  },
   "headline": <?= json_encode($post['titulo'], JSON_UNESCAPED_UNICODE) ?>,
   "description": <?= json_encode($post['subtitulo'] ?? '', JSON_UNESCAPED_UNICODE) ?>,
-  "image": <?= json_encode($ogImage, JSON_UNESCAPED_UNICODE) ?>,
+  "image": <?= json_encode($ogImage, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>,
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
@@ -243,7 +262,33 @@ require_once __DIR__ . '/../includes/header.php';
     }
   },
   "datePublished": <?= json_encode($post['published_at'] ?? date('c')) ?>,
-  "dateModified": <?= json_encode($post['updated_at'] ?? date('c')) ?>
+  "dateModified": <?= json_encode($post['updated_at'] ?? $post['published_at'] ?? date('c')) ?>
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://lauraferreira.adv.br/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Artigos & Orientações",
+      "item": "https://lauraferreira.adv.br/artigos/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": <?= json_encode($post['titulo'], JSON_UNESCAPED_UNICODE) ?>,
+      "item": <?= json_encode($canonicalUrl, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>
+    }
+  ]
 }
 </script>
 
@@ -282,7 +327,7 @@ require_once __DIR__ . '/../includes/header.php';
             <p style="margin-top: 2rem;">
                 <strong>Dra. Laura Ferreira</strong><br>
                 Advogada especialista em Direito Médico e Direito da Saúde.<br>
-                Instagram e demais canais: <a href="https://instagram.com/lauraferreraadv" target="_blank" rel="noopener noreferrer" style="color: var(--color-slate-dark); font-weight: 600;">@lauraferreraadv</a>
+                Instagram e demais canais: <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" rel="noopener noreferrer" style="color: var(--color-slate-dark); font-weight: 600;">@lauraferreiraadv</a>
             </p>
         </div>
 

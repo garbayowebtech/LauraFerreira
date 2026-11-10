@@ -7,8 +7,9 @@
 $pageTitle = "Reajuste de Plano de Saúde aos 59 Anos: Quando é Abusivo? | Dra. Laura Ferreira";
 $pageDescription = "Sua mensalidade disparou após completar 59 anos? Conheça os limites legais do STJ, como anular o aumento e receber a devolução dos valores pagos nos últimos anos.";
 $pageKeywords = "reajuste 59 anos plano de saude, aumento abusivo faixa etaria, tema 952 stj, revisional plano de saude idoso, advogado plano de saude rj";
-$canonicalUrl = "https://lauraferreira.adv.br/artigos/reajuste-faixa-etaria.php";
+$canonicalUrl = "https://lauraferreira.adv.br/artigos/reajuste-faixa-etaria";
 $ogImage = "https://lauraferreira.adv.br/assets/hero-bg.webp";
+$ogType = "article";
 
 require_once __DIR__ . '/../includes/header.php';
 ?>

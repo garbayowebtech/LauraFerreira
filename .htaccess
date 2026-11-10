@@ -9,6 +9,9 @@
     # Sitemap XML
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
+    # Bloquear acesso direto via HTTP a diretórios internos
+    RewriteRule ^(data|php|includes)(/|$) - [F,L]
+
     # Painel CMS e Login
     RewriteRule ^admin/?$ admin.php [L]
     RewriteRule ^login/?$ login.php [L]
@@ -59,8 +62,21 @@
     ExpiresByType application/javascript "access plus 1 month"
 </IfModule>
 
-# Proteção de Diretórios Sensíveis
-<FilesMatch "^\.">
-    Order allow,deny
-    Deny from all
+# Proteção de Diretórios e Arquivos Sensíveis
+<FilesMatch "(^\.|\.(json|lock|md|sql|env|yml|yaml|sh|bak|log)$|^Dockerfile$|^router\.php$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
 </FilesMatch>
+
+# Headers de Segurança HTTP
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>

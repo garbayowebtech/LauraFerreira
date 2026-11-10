@@ -1,7 +1,10 @@
 # Robots.txt - Dra. Laura Ferreira Advocacia
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /login
 Disallow: /data/
+Disallow: /php/
 Disallow: /includes/
 
 Sitemap: https://lauraferreira.adv.br/sitemap.xml

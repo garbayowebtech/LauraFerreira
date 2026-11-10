@@ -7,8 +7,9 @@
 $pageTitle = "Medicamentos Fora do Rol da ANS: Quando a Justiça Obriga o Fornecimento? | Dra. Laura Ferreira";
 $pageDescription = "Saiba como conseguir remédios de alto custo negados pelo plano de saúde ou SUS. Entenda a Lei 14.454/2022 e os critérios judiciais para liminares urgentes.";
 $pageKeywords = "medicamento alto custo SUS, remédio fora rol ans liminar, imunobiológico plano de saúde, canabidiol judicial, advogado direito à saúde";
-$canonicalUrl = "https://lauraferreira.adv.br/artigos/medicamentos-alto-custo.php";
+$canonicalUrl = "https://lauraferreira.adv.br/artigos/medicamentos-alto-custo";
 $ogImage = "https://lauraferreira.adv.br/assets/hero-bg.webp";
+$ogType = "article";
 
 require_once __DIR__ . '/../includes/header.php';
 ?>
