@@ -296,7 +296,7 @@ if (!function_exists('asset_version')) {
                     </span>
                     <div class="mobile-nav-text">
                         <strong>Sobre a Advogada</strong>
-                        <span>Dra. Laura Ferreira • OAB/RJ</span>
+                        <span>Dra. Laura Ferreira • OAB/RJ 252.550</span>
                     </div>
                     <span class="mobile-nav-arrow">›</span>
                 </a>

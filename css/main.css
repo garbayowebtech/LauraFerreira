@@ -619,10 +619,10 @@
 
 .hero-subtitle {
     color: #E2E6EC;
-    font-size: 1.28rem;
-    line-height: 1.75;
+    font-size: 1.66rem;
+    line-height: 1.65;
     margin-bottom: var(--spacing-2xl);
-    max-width: 680px;
+    max-width: 720px;
 }
 
 /* Badges de Destaque Rápido no Hero */
@@ -1493,6 +1493,22 @@
     justify-content: flex-start;
     width: 100%;
     margin-bottom: 0.85rem;
+}
+
+.about-subtitle-oab {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #8C765A;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: -0.25rem;
+    margin-bottom: 0.85rem;
+}
+
+.about-content p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #4B5563;
 }
 
 .about-visual {
@@ -2818,8 +2834,8 @@ textarea.form-control {
     }
 
     .hero-subtitle {
-        font-size: 1.05rem;
-        line-height: 1.6;
+        font-size: 1.36rem;
+        line-height: 1.55;
         margin-bottom: var(--spacing-xl);
     }
 

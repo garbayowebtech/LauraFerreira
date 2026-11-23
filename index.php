@@ -24,7 +24,7 @@ require_once __DIR__ . '/includes/header.php';
       "name": "O plano de saúde negou minha cirurgia ou exame. O que fazer imediatamente?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Exija a negativa formal por escrito com a justificativa do plano. Com o laudo médico detalhado em mãos comprovando a necessidade e a urgência, é possível ingressar com uma Ação Judicial com Pedido de Tutela de Urgência (Liminar) para que a Justiça determine a autorização prioritária do procedimento."
+        "text": "A primeira providência é solicitar ao plano de saúde a negativa formal por escrito, com a justificativa da recusa, pois esse é um direito do paciente. É importante saber que nem toda negativa de cobertura é legítima. Dependendo das circunstâncias, ela poderá ser contestada administrativa ou judicialmente, inclusive com pedido de liminar em situações de urgência. A orientação de um advogado com atuação em Direito da Saúde é importante para avaliar a legalidade da negativa e identificar as medidas cabíveis."
       }
     },
     {
@@ -32,31 +32,39 @@ require_once __DIR__ . '/includes/header.php';
       "name": "Quanto tempo demora para sair uma decisão liminar na área da saúde?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Em casos de urgência e emergência com risco de agravamento ou risco de vida, o pedido de tutela de urgência é analisado com prioridade legal pelo juiz ou pelo Plantão Judiciário, inclusive durante noites e fins de semana."
+        "text": "Em situações de urgência, os pedidos de liminar recebem tratamento prioritário pelo Judiciário, podendo ser apreciados logo no início do processo. Em casos de risco iminente à saúde ou à vida, também é possível recorrer ao Plantão Judiciário, inclusive durante noites, fins de semana e feriados. Por isso, a agilidade na preparação da ação é fundamental. Após a análise jurídica e o recebimento da documentação necessária, o pedido pode ser apresentado imediatamente, conforme a urgência e as particularidades do caso."
       }
     },
     {
       "@type": "Question",
-      "name": "Como conseguir medicamentos de alto custo pelo SUS ou pelo plano de saúde?",
+      "name": "O plano pode se recusar a cobrir medicamento por estar fora do Rol da ANS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "É necessário relatório médico minucioso atestando a enfermidade, a imprescindibilidade do remédio e a ineficácia das opções oferecidas na rede básica, acompanhado da negativa formal do Estado ou do plano de saúde. A Justiça tem reiteradamente assegurado o fornecimento com base no direito constitucional à vida e à saúde."
+        "text": "Não de forma absoluta. A Lei nº 14.454/2022 prevê a possibilidade de cobertura de tratamentos e medicamentos não incluídos no Rol da ANS, desde que atendidos determinados requisitos legais. O médico assistente é o profissional responsável pela indicação do tratamento mais adequado ao paciente. Por isso, a operadora não pode afastar essa indicação de maneira arbitrária, sendo necessária uma análise individualizada para verificar a legalidade da negativa."
       }
     },
     {
       "@type": "Question",
-      "name": "O plano de saúde pode limitar as sessões de terapia para autismo (TEA)?",
+      "name": "O plano pode limitar as sessões de terapia para crianças com Autismo (TEA)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. De acordo com a Resolução Normativa nº 541/2022 da ANS e ampla jurisprudência dos tribunais brasileiros, é ilegal qualquer limitação no número de sessões para terapias multidisciplinares (como método ABA, fonoaudiologia, psicologia e terapia ocupacional) indicadas para pacientes com Transtorno do Espectro Autista."
+        "text": "Não. A Resolução Normativa nº 541 da ANS afastou os limites de sessões com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas para pacientes com TEA ou outros transtornos globais do desenvolvimento. Assim, a imposição de um limite numérico de sessões para essas terapias é abusiva e pode ser contestada."
       }
     },
     {
       "@type": "Question",
-      "name": "Moro fora do Rio de Janeiro. A Dra. Laura Ferreira pode me atender?",
+      "name": "Como conseguir medicamentos de alto custo pelo SUS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Os processos judiciais no Brasil são 100% eletrônicos e digitais. A Dra. Laura Ferreira realiza atendimentos por videoconferência e WhatsApp, atuando com agilidade em tribunais de todos os estados brasileiros e no Distrito Federal."
+        "text": "O fornecimento de medicamentos de alto custo pelo SUS pode ser solicitado administrativamente e, em determinadas situações, pela via judicial. Mesmo quando o medicamento não integra a lista de fornecimento do SUS, a Justiça admite sua concessão em situações excepcionais, conforme os critérios estabelecidos pelo STF e pelo STJ. A análise da prescrição médica, da situação do paciente e dos requisitos legais é fundamental para identificar as medidas cabíveis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Moro fora do Rio de Janeiro ou no exterior. Como funciona o atendimento on-line?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Dra. Laura Ferreira atende clientes em todo o Brasil e no exterior, em demandas relacionadas ao Direito da Saúde brasileiro, por meio do WhatsApp e de videoconferências. Com os processos judiciais eletrônicos, a documentação pode ser enviada digitalmente, assim como a assinatura de procurações e contratos, permitindo a condução das demandas à distância, com praticidade e segurança."
       }
     }
   ]
@@ -365,9 +373,9 @@ require_once __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="section-header reveal" style="margin-bottom: 2rem;">
             <span class="badge badge-ivory section-tag">Triagem Rápida & Sigilosa</span>
-            <h2 style="color: var(--color-white);">Seu Direito à Saúde Foi Negado? Faça a Pré-Avaliação</h2>
+            <h2 style="color: var(--color-white);">Não sabe como agir diante de um problema com a sua saúde?</h2>
             <p style="color: #D1D5DB;">
-                Responda em menos de 1 minuto para receber uma orientação jurídica personalizada e saber os documentos necessários para o seu caso.
+                Responda algumas perguntas em menos de 1 minuto para uma avaliação do seu caso.
             </p>
         </div>
 
@@ -711,7 +719,7 @@ require_once __DIR__ . '/includes/header.php';
                         <img src="/assets/laura_2.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="about-frame-img" width="1500" height="1500" loading="lazy" decoding="async">
                         <div class="about-frame-caption">
                             <span class="about-caption-name">Dra. Laura Ferreira</span>
-                            <span class="about-caption-oab">Direito Médico & da Saúde • OAB/RJ</span>
+                            <span class="about-caption-oab">Direito Médico & da Saúde • OAB/RJ 252.550</span>
                         </div>
                     </div>
                 </div>
@@ -723,20 +731,21 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="badge badge-slate section-tag">Conheça a Advogada</span>
                 </div>
                 <h2>Dra. Laura Ferreira</h2>
+                <div class="about-subtitle-oab">OAB/RJ 252.550</div>
                 <h3 style="font-size: 1.15rem; color: var(--color-terracotta); margin-bottom: 1.25rem;">
-                    Vocação, Rigor Técnico e Dedicação Integral à Vida e ao Direito da Saúde
+                    Rigor técnico, compromisso e dedicação à vida.
                 </h3>
 
-                <p class="lead">
-                    O Direito Médico e da Saúde não lida apenas com leis e processos judiciais; lida com pessoas em momentos de extrema vulnerabilidade, mães lutando pelo tratamento de seus filhos e pacientes que não têm tempo a perder.
+                <p>
+                    O Direito da Saúde vai além das leis e dos processos judiciais. Envolve pessoas em momentos de vulnerabilidade, mães que lutam pelo tratamento de seus filhos e pacientes que não podem esperar. Por trás de cada demanda, existe uma história que merece ser compreendida e tratada com responsabilidade.
                 </p>
 
                 <p>
-                    Com atuação especializada no <strong>Rio de Janeiro</strong> e abrangência em <strong>todo o território nacional</strong>, a <strong>Dra. Laura Ferreira</strong> dedica sua carreira à defesa intransigente de pacientes contra abusos de planos de saúde, omissões estatais no SUS e negligências médicas.
+                    A advocacia exige mais do que conhecimento jurídico. Cada caso é conduzido com dedicação, atenção às suas particularidades e compromisso com os interesses de quem confia em seu trabalho.
                 </p>
 
                 <p>
-                    O diferencial do escritório está no atendimento verdadeiramente acolhedor, transparente e célere — descomplicando a linguagem jurídica e utilizando medidas processuais urgentes para que a decisão da Justiça chegue no momento em que ela é vital.
+                    Com atuação profissional no Rio de Janeiro e atendimento on-line a clientes em todo o Brasil e no exterior, a Dra. Laura Ferreira desenvolve uma advocacia próxima e individualizada, respeitando as necessidades e circunstâncias de cada caso.
                 </p>
 
                 <!-- 4 Pilares -->
@@ -745,32 +754,32 @@ require_once __DIR__ . '/includes/header.php';
                         <div class="pillar-icon">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
                         </div>
-                        <h4>Rigor Técnico Aprofundado</h4>
-                        <p>Domínio das normas da ANS, resoluções médicas e jurisprudência consolidada do STJ e STF.</p>
+                        <h4>Rigor técnico aprofundado</h4>
+                        <p>Domínio da legislação, das normas da ANS e da jurisprudência dos tribunais superiores, aliado à análise criteriosa da documentação médica.</p>
                     </div>
 
                     <div class="about-pillar-card">
                         <div class="pillar-icon">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
                         </div>
-                        <h4>Celeridade em Urgências</h4>
-                        <p>Prontidão para protocolo de pedidos liminares no mesmo dia em casos com risco à saúde.</p>
+                        <h4>Agilidade em situações de urgência</h4>
+                        <p>Atuação prioritária em casos urgentes, com análise criteriosa da documentação e ajuizamento imediato das medidas cabíveis, quando presentes os requisitos legais.</p>
                     </div>
 
                     <div class="about-pillar-card">
                         <div class="pillar-icon">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
                         </div>
-                        <h4>Comunicação Sem Juridiquês</h4>
-                        <p>Explicações claras, contato direto e constante atualização sobre cada andamento processual.</p>
+                        <h4>Comunicação clara e transparente</h4>
+                        <p>Orientações acessíveis, contato direto e informações sobre o andamento de cada demanda.</p>
                     </div>
 
                     <div class="about-pillar-card">
                         <div class="pillar-icon">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                         </div>
-                        <h4>Sigilo & Ética Absolutos</h4>
-                        <p>Tratamento confidencial e respeitoso de prontuários médicos e dados sensíveis de saúde.</p>
+                        <h4>Confidencialidade e segurança</h4>
+                        <p>Sigilo profissional e tratamento responsável das informações médicas e pessoais.</p>
                     </div>
                 </div>
 
@@ -806,7 +815,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="badge badge-terracotta section-tag">Passo a Passo</span>
             <h2>Como Funciona o Nosso Atendimento?</h2>
             <p>
-                Transparência, rigor técnico e acompanhamento em cada etapa. Entenda o processo de atuação na defesa dos seus direitos:
+                Entenda as etapas da nossa atuação, desde a análise inicial até a condução da demanda judicial.
             </p>
         </div>
 
@@ -821,20 +830,20 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <h3 class="step-title">Contato inicial e análise da demanda</h3>
                 <p class="step-desc">
-                    Compreensão da situação apresentada, avaliação preliminar dos documentos e identificação das necessidades jurídicas do cliente.
+                    Compreensão da situação apresentada, análise preliminar dos documentos e identificação das necessidades jurídicas do cliente.
                 </p>
             </div>
 
             <div class="step-card reveal">
                 <div class="step-top-row">
                     <div class="step-icon-box">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                     </div>
                     <span class="step-number">02</span>
                 </div>
                 <h3 class="step-title">Assessoria consultiva e atuação administrativa</h3>
                 <p class="step-desc">
-                    Orientação jurídica, análise de contratos e documentos, elaboração de requerimentos, notificações e recursos administrativos, além da condução das providências burocráticas necessárias à busca de uma solução extrajudicial.
+                    Análise de contratos e documentos, elaboração de requerimentos, notificações e recursos administrativos, além da condução de providências junto aos planos de saúde e hospitais.
                 </p>
             </div>
 
@@ -847,20 +856,20 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <h3 class="step-title">Atuação judicial, quando necessária</h3>
                 <p class="step-desc">
-                    Não sendo possível solucionar a demanda administrativamente, avaliação das medidas judiciais cabíveis, incluindo pedidos de tutela de urgência quando presentes os requisitos legais.
+                    Não sendo possível solucionar a demanda administrativamente, ou quando a situação exigir intervenção imediata, são analisadas as medidas judiciais cabíveis, incluindo pedidos de tutela de urgência, quando presentes os requisitos legais.
                 </p>
             </div>
 
             <div class="step-card reveal">
                 <div class="step-top-row">
                     <div class="step-icon-box">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 12 18 19 11"/></svg>
                     </div>
                     <span class="step-number">04</span>
                 </div>
                 <h3 class="step-title">Acompanhamento processual</h3>
                 <p class="step-desc">
-                    Condução da demanda judicial, acompanhamento das decisões e adoção das providências processuais pertinentes até a sentença, conforme o escopo da contratação.
+                    Condução da demanda judicial, acompanhamento das decisões e adoção das providências processuais cabíveis, com envio de relatórios periódicos para manter o cliente informado sobre o andamento do processo.
                 </p>
             </div>
 
@@ -897,21 +906,24 @@ require_once __DIR__ . '/includes/header.php';
                 <div>
                     <span class="urgency-badge">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                        <span>A Saúde Não Pode Esperar Anos na Justiça</span>
+                        <span>A SAÚDE NÃO PODE ESPERAR ANOS NA JUSTIÇA</span>
                     </span>
                     <h2 style="color: var(--color-white); margin-bottom: 1rem; font-size: clamp(1.8rem, 2.8vw, 2.5rem);">
-                        O Que é e Como Funciona uma Liminar na Saúde?
+                        O que é uma liminar e como ela pode garantir seu tratamento?
                     </h2>
-                    <p style="color: #E2E6EC; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
-                        A <strong>Tutela de Urgência (Liminar)</strong>, fundamentada no Artigo 300 do Código de Processo Civil, é uma ordem provisória expedida pelo juiz logo no início do processo. Ela visa compelir o plano de saúde ou o SUS a autorizar uma cirurgia, internar em UTI ou fornecer um remédio essencial com prioridade e celeridade, antes mesmo do julgamento final da ação.
+                    <p style="color: #E2E6EC; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.25rem;">
+                        Em situações de urgência, nem sempre é possível esperar até o fim de um processo judicial. A liminar é uma decisão que pode ser concedida logo no início da ação, permitindo que o paciente tenha acesso ao tratamento necessário antes do julgamento definitivo.
                     </p>
-                    <p style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.75rem;">
-                        Para a análise judicial do pedido de liminar, é indispensável a apresentação de um <em>laudo médico minucioso</em> demonstrando a probabilidade do direito (fumus boni iuris) e o perigo de dano à vida ou à integridade do paciente (periculum in mora).
+                    <p style="color: #CBD5E1; font-size: 0.98rem; line-height: 1.65; margin-bottom: 1.25rem;">
+                        Por meio dela, a Justiça pode determinar que o plano de saúde ou o poder público autorize uma cirurgia, disponibilize uma internação ou forneça um medicamento, conforme as necessidades de cada caso.
+                    </p>
+                    <p style="color: #CBD5E1; font-size: 0.98rem; line-height: 1.65; margin-bottom: 1.75rem;">
+                        Para solicitar uma liminar, é fundamental apresentar um <strong>relatório médico detalhado</strong>, que demonstre a necessidade e a urgência do tratamento. A orientação jurídica desde o início ajuda a identificar quais informações e documentos são necessários para fundamentar o pedido.
                     </p>
                     <div>
                         <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20pedido%20de%20liminar." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                            <span>Orientação sobre Liminares</span>
+                            <span>Orientação sobre liminares</span>
                         </a>
                     </div>
                 </div>
@@ -926,10 +938,10 @@ require_once __DIR__ . '/includes/header.php';
 <section class="section section-alt" id="depoimentos">
     <div class="container">
         <div class="section-header reveal">
-            <span class="badge badge-slate section-tag">Reconhecimento &amp; Confiança</span>
-            <h2>O Que Nossos Clientes Dizem</h2>
+            <span class="badge badge-slate section-tag">Avaliações no Google</span>
+            <h2>RECONHECIMENTO &amp; CONFIANÇA</h2>
             <p>
-                Avaliações registradas espontaneamente no Google por quem confiou na atuação técnica, transparente e humanizada da Dra. Laura Ferreira.
+                Conheça a experiência de quem já contou com a atuação jurídica da Dra. Laura Ferreira.
             </p>
         </div>
 
@@ -1089,7 +1101,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="badge badge-terracotta section-tag">Esclarecimento de Dúvidas</span>
             <h2>Perguntas Frequentes Sobre Direito à Saúde</h2>
             <p>
-                Respostas diretas e fundamentadas para as principais dúvidas de pacientes e familiares:
+                Esclarecimentos sobre os principais direitos de pacientes e familiares.
             </p>
         </div>
 
@@ -1098,14 +1110,20 @@ require_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question" aria-expanded="false">
                     <div class="faq-question-content">
-                        <span class="faq-category-tag">Negativa de Plano</span>
+                        <span class="faq-category-tag">Negativa de Plano de Saúde</span>
                         <span class="faq-question-title">O plano de saúde negou minha cirurgia ou exame. O que fazer imediatamente?</span>
                     </div>
                     <div class="faq-icon">+</div>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        A primeira providência é exigir do plano a <strong>negativa formal por escrito</strong>, contendo a justificativa e o número de protocolo (o plano é obrigado por lei a fornecer). Com a negativa e um relatório detalhado do seu médico demonstrando a necessidade clínica do procedimento, procure imediatamente um advogado especialista em Direito da Saúde para ajuizar uma Ação com Pedido de Liminar.
+                        A primeira providência é solicitar ao plano de saúde a <strong>negativa formal por escrito, com a justificativa da recusa</strong>, pois esse é um direito do paciente.
+                    </p>
+                    <p>
+                        É importante saber que nem toda negativa de cobertura é legítima. Dependendo das circunstâncias, ela poderá ser contestada administrativa ou judicialmente, inclusive com pedido de liminar em situações de urgência.
+                    </p>
+                    <p>
+                        A orientação de um advogado com atuação em Direito da Saúde é importante para avaliar a legalidade da negativa e identificar as medidas cabíveis.
                     </p>
                 </div>
             </div>
@@ -1120,7 +1138,10 @@ require_once __DIR__ . '/includes/header.php';
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Em situações graves ou de urgência comprovada pelo laudo médico, o pedido de liminar é apreciado pelo juiz com prioridade legal após a distribuição do processo. Em situações com risco iminente de agravamento ou morte durante noites, fins de semana ou feriados, o pedido pode ser apreciado no Plantão Judiciário, conforme a urgência do caso concreto.
+                        Em situações de urgência, os pedidos de liminar recebem tratamento prioritário pelo Judiciário, podendo ser apreciados logo no início do processo. Em casos de risco iminente à saúde ou à vida, também é possível recorrer ao Plantão Judiciário, inclusive durante noites, fins de semana e feriados.
+                    </p>
+                    <p>
+                        Por isso, a agilidade na preparação da ação é fundamental. Após a análise jurídica e o recebimento da documentação necessária, o pedido pode ser apresentado imediatamente, conforme a urgência e as particularidades do caso.
                     </p>
                 </div>
             </div>
@@ -1135,7 +1156,10 @@ require_once __DIR__ . '/includes/header.php';
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Não de forma absoluta. A Lei nº 14.454/2022 estabeleceu critérios expressos para que tratamentos e remédios fora do rol da ANS sejam custeados pelos planos, bastando que haja comprovação de eficácia científica, recomendação da Conitec ou de órgãos internacionais de saúde de renome. O médico assistente é o responsável por determinar o melhor tratamento, não o convênio.
+                        Não de forma absoluta. A Lei nº 14.454/2022 prevê a possibilidade de cobertura de tratamentos e medicamentos não incluídos no Rol da ANS, desde que atendidos determinados requisitos legais.
+                    </p>
+                    <p>
+                        O médico assistente é o profissional responsável pela indicação do tratamento mais adequado ao paciente. Por isso, a operadora não pode afastar essa indicação de maneira arbitrária, sendo necessária uma análise individualizada para verificar a legalidade da negativa.
                     </p>
                 </div>
             </div>
@@ -1150,7 +1174,7 @@ require_once __DIR__ . '/includes/header.php';
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Não. A Resolução Normativa nº 541 da ANS pôs fim a qualquer limitação de número de consultas e sessões com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas para pacientes diagnosticados com TEA ou outros transtornos globais do desenvolvimento. Qualquer negativa com base em "número de sessões" é flagrantemente abusiva e ilegal.
+                        Não. A Resolução Normativa nº 541 da ANS afastou os limites de sessões com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas para pacientes com TEA ou outros transtornos globais do desenvolvimento. Assim, a imposição de um limite numérico de sessões para essas terapias é abusiva e pode ser contestada.
                     </p>
                 </div>
             </div>
@@ -1158,14 +1182,20 @@ require_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question" aria-expanded="false">
                     <div class="faq-question-content">
-                        <span class="faq-category-tag">Fornecimento SUS</span>
+                        <span class="faq-category-tag">Fornecimento pelo SUS</span>
                         <span class="faq-question-title">Como conseguir medicamentos de alto custo pelo SUS?</span>
                     </div>
                     <div class="faq-icon">+</div>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Para fornecimento pelo SUS, de acordo com as teses do STJ e STF, é necessário comprovar: a imprescindibilidade do medicamento e a ineficácia dos fármacos fornecidos pelo SUS para aquela patologia; a incapacidade financeira do paciente para arcar com o custo; e a existência de registro do medicamento na ANVISA. Com tais requisitos preenchidos no laudo médico, a Justiça determina o fornecimento pelo Estado.
+                        O fornecimento de medicamentos de alto custo pelo SUS pode ser solicitado administrativamente e, em determinadas situações, pela via judicial.
+                    </p>
+                    <p>
+                        Mesmo quando o medicamento não integra a lista de fornecimento do SUS, a Justiça admite sua concessão em situações excepcionais, conforme os critérios estabelecidos pelo STF e pelo STJ.
+                    </p>
+                    <p>
+                        A análise da prescrição médica, da situação do paciente e dos requisitos legais é fundamental para identificar as medidas cabíveis.
                     </p>
                 </div>
             </div>
@@ -1173,14 +1203,17 @@ require_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question" aria-expanded="false">
                     <div class="faq-question-content">
-                        <span class="faq-category-tag">Atendimento Nacional</span>
-                        <span class="faq-question-title">Moro fora do Rio de Janeiro. Como funciona o atendimento online?</span>
+                        <span class="faq-category-tag">Atendimento Nacional e Internacional</span>
+                        <span class="faq-question-title">Moro fora do Rio de Janeiro ou no exterior. Como funciona o atendimento on-line?</span>
                     </div>
                     <div class="faq-icon">+</div>
                 </button>
                 <div class="faq-answer">
                     <p>
-                        Hoje o Poder Judiciário brasileiro opera com processos 100% eletrônicos (PJe, e-Proc, Projudi). A Dra. Laura Ferreira atende clientes em todo o Brasil por videoconferência, telefone e WhatsApp. Toda a documentação e procuração é assinada digitalmente com validade jurídica, permitindo uma atuação rápida em qualquer tribunal do país.
+                        A Dra. Laura Ferreira atende clientes em todo o Brasil e no exterior, em demandas relacionadas ao Direito da Saúde brasileiro, por meio do WhatsApp e de videoconferências.
+                    </p>
+                    <p>
+                        Com os processos judiciais eletrônicos, a documentação pode ser enviada digitalmente, assim como a assinatura de procurações e contratos, permitindo a condução das demandas à distância, com praticidade e segurança.
                     </p>
                 </div>
             </div>
@@ -1484,7 +1517,6 @@ require_once __DIR__ . '/includes/header.php';
                             <option value="Autismo e Terapias (TEA)">Terapias para Autismo (TEA)</option>
                             <option value="Erro Médico ou Hospitalar">Erro Médico ou Hospitalar</option>
                             <option value="Reajuste Abusivo de Plano">Reajuste Abusivo de Plano de Saúde</option>
-                            <option value="Assessoria Jurídica para Médicos">Assessoria Jurídica para Médicos/Clínicas</option>
                             <option value="Outro Assunto em Saúde">Outro Assunto em Saúde</option>
                         </select>
                     </div>
