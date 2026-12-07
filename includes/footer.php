@@ -9,7 +9,7 @@
                     <img src="/assets/logo_3.png" alt="Logotipo Dra. Laura Ferreira" class="footer-brand-logo" width="96" height="72" loading="lazy" decoding="async">
                     <h3 style="font-size: 1.25rem; color: var(--color-white); margin-bottom: 0.5rem;">Dra. Laura Ferreira</h3>
                     <p class="footer-desc">
-                        Advocacia de excelência e humanizada com dedicação exclusiva ao Direito Médico e da Saúde. Defendendo vidas, dignidade e o acesso pleno a tratamentos médicos em todo o Brasil.
+                        Advocacia de excelência e humanizada com dedicação exclusiva ao Direito da Saúde. Defendendo vidas, dignidade e o acesso pleno a tratamentos de saúde em todo o Brasil e no exterior.
                     </p>
                     <div style="display: flex; gap: 0.75rem; margin-top: 1rem;">
                         <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" rel="noopener noreferrer" style="color: var(--color-terracotta); background: rgba(255,255,255,0.06); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;" aria-label="Instagram">
@@ -30,7 +30,7 @@
                         <li><a href="/#areas" class="footer-link">Terapias para Autismo (TEA)</a></li>
                         <li><a href="/#areas" class="footer-link">Ações por Erro Médico</a></li>
                         <li><a href="/#areas" class="footer-link">Reajustes Abusivos de Planos</a></li>
-                        <li><a href="/#areas" class="footer-link">Defesa para Médicos no CRM</a></li>
+                        <li><a href="/#areas" class="footer-link">Reembolso de Despesas de Saúde</a></li>
                     </ul>
                 </div>
 
@@ -63,7 +63,7 @@
                             Instagram: <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" style="color: var(--color-terracotta);">@lauraferreiraadv</a>
                         </li>
                         <li style="color: #9CA3AF; font-size: 0.8rem; margin-top: 0.5rem;">
-                            Atendimento presencial no Rio de Janeiro (RJ) mediante agendamento prévio. Atendimento telepresencial e liminares para todo o Brasil.
+                            Atendimento on-line e liminares para clientes em todo o Brasil e no exterior.
                         </li>
                     </ul>
                 </div>
@@ -72,7 +72,7 @@
             <!-- Aviso Ético OAB -->
             <div style="margin-top: 2rem;">
                 <div class="oab-disclaimer">
-                    <strong>Aviso Informativo e Ético:</strong> Este website tem caráter estritamente informativo e educativo, em estrita observância ao Código de Ética e Disciplina da OAB e ao Provimento 205/2021 do Conselho Federal da Ordem dos Advogados do Brasil (CFOAB). Nenhuma das informações contidas substitui a consulta jurídica individualizada com um advogado regularmente inscrito na OAB.
+                    <strong>Aviso Informativo e Ético:</strong> Este website tem caráter estritamente informativo e educativo, em estrita observância ao Código de Ética e Disciplina da OAB. Nenhuma das informações contidas substitui a consulta jurídica individualizada com um advogado regularmente inscrito na OAB.
                 </div>
             </div>
 
@@ -84,8 +84,8 @@
                     </div>
                     <div style="display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap;">
                         <a href="/politica-de-cookies" style="color: var(--color-ivory); text-decoration: underline; text-underline-offset: 3px; font-size: 0.85rem;">Política de Cookies & Privacidade</a>
-                        <span>Direito Médico e da Saúde</span>
-                        <span>Rio de Janeiro - Brasil</span>
+                        <span>Direito da Saúde</span>
+                        <span>Atendimento Nacional e Internacional</span>
                         <span class="footer-credit">Desenvolvido por <a href="https://garbayowebtech.com" target="_blank" rel="noopener noreferrer" style="color: var(--color-ivory); text-decoration: underline; text-underline-offset: 3px;">garbayowebtech.com</a></span>
                     </div>
                 </div>

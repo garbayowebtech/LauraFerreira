@@ -1,6 +1,6 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo SEO 3: Reajuste por faixa etária e 59 anos
  */
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",

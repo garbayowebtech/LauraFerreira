@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo: Plano de saúde negou medicamento de alto custo. O que fazer?
  */
 
 $pageTitle = "Plano de saúde negou medicamento de alto custo. O que fazer? | Dra. Laura Ferreira Advocacia";
 $pageDescription = "Saiba o que fazer quando a negativa coloca o sucesso do tratamento em risco";
-$pageKeywords = "medicamentos de alto custo, direito da saude, plano de saude, advogada direito medico rio de janeiro, dra laura ferreira";
+$pageKeywords = "medicamentos de alto custo, direito da saude, plano de saude, advogada direito da saude rio de janeiro, dra laura ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/medicamento-alto-custo-o-que-fazer";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/medicamento-alto-custo-o-que-fazer.webp";
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span>4 min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <!-- Imagem de Capa do Artigo -->
@@ -132,7 +132,7 @@ Mas, principalmente em situações envolvendo tratamentos essenciais, urgência 
 </p><p>Por isso, diante desse tipo de situação, é essencial a análise individualizada por um advogado especializado em Direito da Saúde para avaliar a legalidade da negativa e definir quais medidas são mais adequadas para cada caso.</p>
 
 <p>Por: Dra. Laura Ferreira
-Advogada especialista em Direito Médico e Direito da Saúde.
+Advogada especialista em Direito da Saúde.
 Instagram: @lauraferreiraadv</p>
         </div>
 

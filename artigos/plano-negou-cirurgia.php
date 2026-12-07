@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo SEO 1: Plano negou cirurgia ou exame
  */
 
 $pageTitle = "Plano Negou Cirurgia ou Exame? Saiba Como Agir e Reverter na Justiça | Dra. Laura Ferreira";
 $pageDescription = "Teve cirurgia, exame ou internação negada pelo plano de saúde? Veja como pleitear uma liminar de urgência na Justiça para a realização do seu tratamento.";
-$pageKeywords = "plano negou cirurgia, negativa de cobertura plano de saúde, liminar contra plano de saúde, negativa de stent prótese, advogado direito médico rio de janeiro";
+$pageKeywords = "plano negou cirurgia, negativa de cobertura plano de saúde, liminar contra plano de saúde, negativa de stent prótese, advogado direito da saude rio de janeiro";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/plano-negou-cirurgia";
 $ogImage = "https://lauraferreira.adv.br/assets/hero-bg.webp";
 $ogType = "article";
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -96,7 +96,7 @@ require_once __DIR__ . '/../includes/header.php';
                 Como a saúde não pode aguardar os meses ou anos que um processo judicial convencional costuma demorar, a legislação brasileira prevê a <strong>Tutela de Urgência (Liminar)</strong>, prevista no Artigo 300 do Código de Processo Civil.
             </p>
             <p>
-                O advogado especialista em Direito Médico redige e distribui a ação em caráter de urgência. O juiz avalia a documentação e, verificando a verossimilhança do direito e o risco à integridade física do paciente, expede uma ordem judicial imediata determinando que o plano de saúde autorize e custeie todo o procedimento, geralmente <strong>sob pena de multa diária (astreintes) de R$ 5.000,00 a R$ 50.000,00</strong> em caso de descumprimento.
+                O advogado especialista em Direito da Saúde redige e distribui a ação em caráter de urgência. O juiz avalia a documentação e, verificando a verossimilhança do direito e o risco à integridade física do paciente, expede uma ordem judicial imediata determinando que o plano de saúde autorize e custeie todo o procedimento, geralmente <strong>sob pena de multa diária (astreintes) de R$ 5.000,00 a R$ 50.000,00</strong> em caso de descumprimento.
             </p>
 
             <!-- Box de Destaque / CTA de Artigo -->

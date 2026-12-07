@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo: Reajuste de plano de saúde: quando questionar?
  */
 
 $pageTitle = "Reajuste de plano de saúde: quando questionar? | Dra. Laura Ferreira Advocacia";
 $pageDescription = "Saiba quais fatores influenciam os reajustes e quando o aumento merece atenção.";
-$pageKeywords = "reajustes & consumidor, direito da saude, plano de saude, advogada direito medico rio de janeiro, dra laura ferreira";
+$pageKeywords = "reajustes & consumidor, direito da saude, plano de saude, advogada direito da saude rio de janeiro, dra laura ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/reajuste-plano-de-saude-quando-questionar";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/reajuste-plano-de-saude-quando-questionar.webp";
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span>5 min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <!-- Imagem de Capa do Artigo -->

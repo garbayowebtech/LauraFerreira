@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo: Pagou pelo tratamento? Veja quando há direito ao reembolso!
  */
 
 $pageTitle = "Pagou pelo tratamento? Veja quando há direito ao reembolso! | Dra. Laura Ferreira Advocacia";
 $pageDescription = "Em determinadas situações, o plano de saúde pode ser obrigado a ressarcir despesas médicas assumidas pelo próprio paciente.";
-$pageKeywords = "direito dos planos, direito da saude, plano de saude, advogada direito medico rio de janeiro, dra laura ferreira";
+$pageKeywords = "direito dos planos, direito da saude, plano de saude, advogada direito da saude rio de janeiro, dra laura ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/pagou-pelo-tratamento-reembolso";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/pagou-pelo-tratamento-reembolso.webp";
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span>6 min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <!-- Imagem de Capa do Artigo -->

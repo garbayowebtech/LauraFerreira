@@ -1,6 +1,6 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Header Template, SEO Meta Tags & Schema.org JSON-LD
  */
 
@@ -12,9 +12,9 @@ if (!headers_sent()) {
 }
 
 $cleanUriPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
-$pageTitle = $pageTitle ?? "Dra. Laura Ferreira | Advogada Especialista em Direito Médico e da Saúde no Rio de Janeiro e Brasil";
-$pageDescription = $pageDescription ?? "Especialista em Direito Médico e da Saúde: liminares de urgência para negativas de cirurgias, medicamentos de alto custo pelo SUS/planos e erro médico. Atendimento no Rio de Janeiro e em todo o Brasil.";
-$pageKeywords = $pageKeywords ?? "direito médico, direito da saúde, advogada direito médico rio de janeiro, liminar plano de saúde, negativa cirurgia, medicamento alto custo SUS, erro médico indenização, autismo método ABA plano, Dra Laura Ferreira";
+$pageTitle = $pageTitle ?? "Dra. Laura Ferreira | Advogada Especialista em Direito da Saúde no Rio de Janeiro, Brasil e Exterior";
+$pageDescription = $pageDescription ?? "Especialista em Direito da Saúde: liminares de urgência para negativas de cirurgias, medicamentos de alto custo pelo SUS/planos e erro médico. Atendimento no Rio de Janeiro, em todo o Brasil e no exterior.";
+$pageKeywords = $pageKeywords ?? "direito da saúde, advogada direito da saúde rio de janeiro, liminar plano de saúde, negativa cirurgia, medicamento alto custo SUS, erro médico indenização, autismo método ABA plano, Dra Laura Ferreira";
 $canonicalUrl = $canonicalUrl ?? ("https://lauraferreira.adv.br" . ($cleanUriPath === '/index.php' ? '/' : $cleanUriPath));
 $ogImage = $ogImage ?? "https://lauraferreira.adv.br/assets/logo_1.png";
 $ogType = $ogType ?? "website";
@@ -51,7 +51,7 @@ if (!function_exists('asset_version')) {
     <meta property="og:title" content="<?= htmlspecialchars($pageTitle) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($pageDescription) ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl) ?>">
-    <meta property="og:site_name" content="Dra. Laura Ferreira - Direito Médico e da Saúde">
+    <meta property="og:site_name" content="Dra. Laura Ferreira - Direito da Saúde">
     <meta property="og:image" content="<?= htmlspecialchars($ogImage) ?>">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="675">
@@ -72,7 +72,7 @@ if (!function_exists('asset_version')) {
     <!-- Tipografia Google Fonts (Preconnect para carregamento ultrarrápido) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Estilos Estruturais com Cache Busting Automático -->
     <link rel="stylesheet" href="<?= asset_version('/css/variables.css') ?>">
@@ -89,13 +89,13 @@ if (!function_exists('asset_version')) {
     {
       "@context": "https://schema.org",
       "@type": ["LegalService", "Attorney"],
-      "name": "Dra. Laura Ferreira - Advocacia em Direito Médico e da Saúde",
+      "name": "Dra. Laura Ferreira - Advocacia em Direito da Saúde",
       "image": "https://lauraferreira.adv.br/assets/logo_1.png",
       "url": "https://lauraferreira.adv.br",
       "telephone": "+55-21-99329-2332",
       "email": "lauraferreraadv@gmail.com",
       "priceRange": "$$",
-      "description": "Advocacia especializada em Direito Médico e da Saúde: liminares contra negativas de planos de saúde, fornecimento de remédios de alto custo pelo SUS e ações de erro médico no Rio de Janeiro e Brasil.",
+      "description": "Advocacia especializada em Direito da Saúde: liminares contra negativas de planos de saúde, fornecimento de remédios de alto custo pelo SUS e ações de erro médico no Rio de Janeiro, Brasil e exterior.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Rio de Janeiro",
@@ -352,7 +352,7 @@ if (!function_exists('asset_version')) {
                     </span>
                     <div class="mobile-nav-text">
                         <strong>Contato & Atendimento</strong>
-                        <span>Rio de Janeiro e todo o Brasil</span>
+                        <span>Atendimento no Brasil e no exterior</span>
                     </div>
                     <span class="mobile-nav-arrow">›</span>
                 </a>
@@ -388,7 +388,7 @@ if (!function_exists('asset_version')) {
             </div>
             <div class="mobile-drawer__contact-item">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>Rio de Janeiro - RJ • Atendimento Nacional</span>
+                <span>Rio de Janeiro - RJ • Atendimento Nacional e Internacional</span>
             </div>
         </div>
     </aside>

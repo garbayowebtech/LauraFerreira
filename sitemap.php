@@ -1,6 +1,6 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Dynamic XML Sitemap Generator for SEO Crawlers (Static + Supabase CMS)
  */
 

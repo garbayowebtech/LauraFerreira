@@ -1,6 +1,6 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Backend de Processamento Seguro de Contatos & Leads
  */
 

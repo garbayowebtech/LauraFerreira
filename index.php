@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Landing Page Principal - SEO Técnico & SSR
  */
 
-$pageTitle = "Dra. Laura Ferreira | Advogada Especialista em Direito Médico e da Saúde • Rio de Janeiro e Brasil";
-$pageDescription = "Defesa especializada contra negativas de planos de saúde, obtenção de medicamentos de alto custo pelo SUS/planos e ações de erro médico. Atendimento humanizado em todo o Brasil.";
-$pageKeywords = "advogada direito médico, direito da saúde rio de janeiro, liminar plano de saúde, negativa de cirurgia plano, medicamento alto custo SUS, erro médico indenização, tratamento autismo ABA plano, Dra Laura Ferreira advocacia";
+$pageTitle = "Dra. Laura Ferreira | Advogada Especialista em Direito da Saúde • Rio de Janeiro, Brasil e Exterior";
+$pageDescription = "Defesa especializada contra negativas de planos de saúde, obtenção de medicamentos de alto custo pelo SUS/planos e ações de erro médico. Atendimento humanizado em todo o Brasil e no exterior.";
+$pageKeywords = "advogada direito da saúde, direito da saúde rio de janeiro, liminar plano de saúde, negativa de cirurgia plano, medicamento alto custo SUS, erro médico indenização, tratamento autismo ABA plano, Dra Laura Ferreira advocacia";
 $canonicalUrl = "https://lauraferreira.adv.br/";
 $ogImage = "https://lauraferreira.adv.br/assets/logo_1.png";
 
@@ -91,7 +91,7 @@ require_once __DIR__ . '/includes/header.php';
                 </h1>
 
                 <p class="hero-subtitle">
-                    Atuação em Direito Médico e da Saúde, com orientação jurídica individualizada e compromisso com cada demanda.
+                    Atuação em Direito da Saúde, com orientação jurídica individualizada e compromisso com cada demanda.
                 </p>
 
                 <!-- Indicadores de Credibilidade (Oculto conforme solicitado) -->
@@ -102,11 +102,11 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <div class="hero-stat-item">
                         <span class="stat-number">Especializada</span>
-                        <span class="stat-label">Atuação dedicada em Direito Médico e da Saúde</span>
+                        <span class="stat-label">Atuação dedicada em Direito da Saúde</span>
                     </div>
                     <div class="hero-stat-item">
-                        <span class="stat-number">Nacional</span>
-                        <span class="stat-label">Atuação online em todos os tribunais do Brasil e RJ</span>
+                        <span class="stat-number">Nacional &amp; Internacional</span>
+                        <span class="stat-label">Atuação on-line em todo o Brasil e no exterior</span>
                     </div>
                 </div>
             </div>
@@ -115,7 +115,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="hero-visual-col reveal active">
                 <div class="hero-image-wrapper">
                     <div class="hero-image-frame">
-                        <img src="/assets/laura_1.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="hero-lawyer-img" width="500" height="500" fetchpriority="high" decoding="async">
+                        <img src="/assets/laura_1.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito da Saúde" class="hero-lawyer-img" width="500" height="500" fetchpriority="high" decoding="async">
                     </div>
                 </div>
             </div>
@@ -132,21 +132,11 @@ require_once __DIR__ . '/includes/header.php';
         <div class="trust-bar-grid">
             <div class="trust-item">
                 <div class="trust-item-icon">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-                </div>
-                <div class="trust-item-text">
-                    <strong>Provimento 205/2021 CFOAB</strong>
-                    <span>Publicidade ética e informativa</span>
-                </div>
-            </div>
-
-            <div class="trust-item">
-                <div class="trust-item-icon">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                 </div>
                 <div class="trust-item-text">
                     <strong>Sigilo Profissional Absoluto</strong>
-                    <span>Proteção rigorosa de dados médicos</span>
+                    <span>Proteção rigorosa de dados de saúde</span>
                 </div>
             </div>
 
@@ -155,8 +145,8 @@ require_once __DIR__ . '/includes/header.php';
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </div>
                 <div class="trust-item-text">
-                    <strong>Atendimento Nacional</strong>
-                    <span>Presencial no RJ e 100% digital</span>
+                    <strong>Atendimento Nacional e Internacional</strong>
+                    <span>Atuação em todo o Brasil e exterior 100% on-line</span>
                 </div>
             </div>
 
@@ -188,65 +178,94 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="areas-grid">
             
-            <!-- Card 1: Negativa de Cirurgias e Exames -->
+            <!-- Card 1: Atuação Administrativa e Extrajudicial -->
+            <article class="area-card reveal">
+                <div class="area-icon-box">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
+                </div>
+                <h3 class="area-card-title">Atuação Administrativa e Extrajudicial</h3>
+                <p class="area-card-desc">
+                    Condução de demandas administrativas junto aos planos de saúde e hospitais, com atuação direta na resolução de pendências, solicitações de cobertura e negativas de atendimento.
+                </p>
+                <div class="area-bullet-list">
+                    <div class="area-bullet-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                        <span>Reclamações na ANS e nas ouvidorias dos planos de saúde</span>
+                    </div>
+                    <div class="area-bullet-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                        <span>Contestação administrativa de negativas de cobertura e reembolso</span>
+                    </div>
+                    <div class="area-bullet-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                        <span>Tratativas com operadoras e hospitais para autorização de cirurgias, medicamentos e tratamentos</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20atendimento%20administrativo%20ou%20extrajudicial%20relacionado%20ao%20meu%20plano%20de%20sa%C3%BAde." target="_blank" rel="noopener noreferrer" class="area-card-cta">
+                    <span>Solicitar atendimento</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+
+            <!-- Card 2: Negativa de Cirurgias, Próteses e Internações -->
             <article class="area-card reveal">
                 <div class="area-icon-box">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
                 </div>
                 <h3 class="area-card-title">Negativa de Cirurgias, Próteses e Internações</h3>
                 <p class="area-card-desc">
-                    Atuação imediata contra a recusa injusta de planos de saúde em cobrir procedimentos cirúrgicos vitais, leitos de CTI/UTI e materiais especiais (OPME).
+                    Atuação imediata em casos de urgências e emergências e contra negativas abusivas de planos de saúde envolvendo cirurgias, internações em UTI/CTI, próteses e materiais cirúrgicos especiais (OPME).
                 </p>
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Pedido de tutela de urgência (liminar)</span>
+                        <span>Ajuizamento de ações com pedido de liminar em situações de urgência</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Cobertura de próteses, órteses e stents</span>
+                        <span>Cobertura de próteses, órteses, stents e materiais cirúrgicos</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Internação imediata em rede credenciada</span>
+                        <span>Negativas de internação e ausência de leitos na rede credenciada</span>
                     </div>
                 </div>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Meu%20plano%20de%20sa%C3%BAde%20negou%20uma%20cirurgia%2Fexame.%20Preciso%20de%20ajuda." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Consultar sobre Negativa</span>
+                    <span>Solicitar atendimento sobre negativas</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </article>
 
-            <!-- Card 2: Medicamentos de Alto Custo -->
+            <!-- Card 3: Medicamentos de Alto Custo (Planos e SUS) -->
             <article class="area-card reveal">
                 <div class="area-icon-box">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5L3.5 13.5a4.95 4.95 0 0 1 7-7l7 7a4.95 4.95 0 0 1-7 7z"/><line x1="8.5" y1="8.5" x2="15.5" y2="15.5"/></svg>
                 </div>
                 <h3 class="area-card-title">Medicamentos de Alto Custo (Planos e SUS)</h3>
                 <p class="area-card-desc">
-                    Atuação jurídica para o fornecimento de fármacos oncológicos, imunobiológicos e tratamentos para doenças raras negados pelo Estado ou convênio.
+                    Atuação em casos de negativa de medicamentos/tratamentos para doenças graves, crônicas, raras e oncológicas, tanto pelos planos de saúde quanto pelo SUS.
                 </p>
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Medicamentos fora do rol taxativo da ANS</span>
+                        <span>Medicamentos não previstos no rol da ANS</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Ações contra o Estado e Município (SUS)</span>
+                        <span>Ações contra o Estado, municípios e planos de saúde para fornecimento de medicamentos</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Tratamentos oncológicos e canabidiol medicinal</span>
+                        <span>Tratamentos oncológicos, imunobiológicos e canabidiol medicinal</span>
                     </div>
                 </div>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Preciso%20de%20aux%C3%ADlio%20para%20obter%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Consultar Medicamento</span>
+                    <span>Solicitar atendimento sobre medicamentos de alto custo</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </article>
 
-            <!-- Card 3: Tratamento para Autismo (TEA) -->
+            <!-- Card 4: Tratamento para Autismo (TEA) -->
             <article class="area-card reveal">
                 <div class="area-icon-box">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
@@ -275,89 +294,60 @@ require_once __DIR__ . '/includes/header.php';
                 </a>
             </article>
 
-            <!-- Card 4: Erro Médico e Hospitalar -->
+            <!-- Card 5: Erro Médico, Odontológico e Hospitalar -->
             <article class="area-card reveal">
                 <div class="area-icon-box">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>
                 </div>
                 <h3 class="area-card-title">Erro Médico, Odontológico e Hospitalar</h3>
                 <p class="area-card-desc">
-                    Responsabilização civil por imperícia, negligência ou imprudência em cirurgias plásticas, partos, procedimentos estéticos e falhas de diagnóstico.
+                    Atuação em casos de falhas na assistência médica, odontológica e hospitalar, envolvendo negligência, imprudência ou imperícia em cirurgias, partos, procedimentos estéticos, diagnósticos, tratamentos e demais situações.
                 </p>
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Indenização por danos morais, estéticos e materiais</span>
+                        <span>Indenização por danos morais, materiais e estéticos</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Pensão mensal em casos de incapacidade permanente</span>
+                        <span>Análise técnica aprofundada de prontuários e toda a documentação médica</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Análise técnica aprofundada de prontuários</span>
+                        <span>Responsabilização por falhas na assistência envolvendo casos complexos e sensíveis</span>
                     </div>
                 </div>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20analisar%20um%20poss%C3%ADvel%20caso%20de%20erro%20m%C3%A9dico." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Avaliar Caso de Erro Médico</span>
+                    <span>Solicitar atendimento sobre erro médico</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </article>
 
-            <!-- Card 5: Reajustes Abusivos de Planos -->
+            <!-- Card 6: Reajustes Abusivos de Planos de Saúde -->
             <article class="area-card reveal">
                 <div class="area-icon-box">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
                 </div>
                 <h3 class="area-card-title">Reajustes Abusivos de Planos de Saúde</h3>
                 <p class="area-card-desc">
-                    Revisão judicial de aumentos desproporcionais por faixa etária (especialmente aos 59 anos) e sinistralidade injustificada em planos coletivos e por adesão.
+                    Análise e revisão de reajustes excessivos por faixa etária, especialmente aos 59 anos, aumentos por sinistralidade e irregularidades em planos coletivos e falsos coletivos.
                 </p>
                 <div class="area-bullet-list">
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Redução imediata da mensalidade cobrada</span>
+                        <span>Revisão de reajustes e cobranças potencialmente abusivas</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Restituição retroativa dos valores pagos a mais</span>
+                        <span>Restituição de valores pagos indevidamente</span>
                     </div>
                     <div class="area-bullet-item">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Combate ao cancelamento unilateral de planos</span>
+                        <span>Contestação de cancelamentos unilaterais de planos de saúde</span>
                     </div>
                 </div>
                 <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Sofri%20um%20reajuste%20abusivo%20no%20meu%20plano%20de%20sa%C3%BAde." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Revisar Reajuste</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </article>
-
-            <!-- Card 6: Defesa e Assessoria para Profissionais da Saúde -->
-            <article class="area-card reveal">
-                <div class="area-icon-box">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                </div>
-                <h3 class="area-card-title">Direito Médico Preventivo & Defesa no CRM</h3>
-                <p class="area-card-desc">
-                    Assessoria jurídica estratégica para médicos, dentistas e clínicas: blindagem contratual, adequação de TCLE e defesa técnica em sindicâncias e PEPs.
-                </p>
-                <div class="area-bullet-list">
-                    <div class="area-bullet-item">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Defesa ética em Processos Disciplinares (CRM/CFM)</span>
-                    </div>
-                    <div class="area-bullet-item">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Elaboração de Termos de Consentimento (TCLE)</span>
-                    </div>
-                    <div class="area-bullet-item">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                        <span>Gestão de risco jurídico hospitalar e de consultórios</span>
-                    </div>
-                </div>
-                <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Sou%20m%C3%A9dico%2Fgestor%20de%20sa%C3%BAde%20e%20gostaria%20de%20uma%20assessoria%20preventiva." target="_blank" rel="noopener noreferrer" class="area-card-cta">
-                    <span>Assessoria para Médicos</span>
+                    <span>Solicitar atendimento sobre reajuste de plano de saúde</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </article>
@@ -410,63 +400,63 @@ require_once __DIR__ . '/includes/header.php';
                 </p>
 
                 <div class="triage-options-grid">
-                    <button type="button" class="triage-option-btn" data-value="negativa-cirurgia-exame" data-allow-high-urgency="true">
+                    <button type="button" class="triage-option-btn" data-value="ajuda-plano-saude" data-allow-high-urgency="true">
                         <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
                         </div>
                         <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Plano negou cirurgia, exame ou internação</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Cirurgias, CTI/UTI, próteses ou home care recusados</span>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Preciso de ajuda com meu plano de saúde</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Reclamações na ANS, contestação de negativas e contato direto com planos de saúde e hospitais para solicitações e autorizações.</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="triage-option-btn" data-value="negativa-cirurgia-exame" data-allow-high-urgency="true">
+                        <div class="triage-option-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v4"/><path d="M7 11h4"/></svg>
+                        </div>
+                        <div>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Meu plano negou cirurgia, exame ou internação</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Cirurgias, CTI/UTI, próteses, materiais cirúrgicos ou home care negados.</span>
                         </div>
                     </button>
 
                     <button type="button" class="triage-option-btn" data-value="medicamento-alto-custo" data-allow-high-urgency="true">
                         <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5L3.5 13.5a4.95 4.95 0 0 1 7-7l7 7a4.95 4.95 0 0 1-7 7z"/></svg>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 20.5L3.5 13.5a4.95 4.95 0 0 1 7-7l7 7a4.95 4.95 0 0 1-7 7z"/><line x1="8.5" y1="8.5" x2="15.5" y2="15.5"/></svg>
                         </div>
                         <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Medicamento de alto custo negado</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Fármacos oncológicos, raros ou especiais (Plano ou SUS)</span>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Meu medicamento de alto custo foi negado</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Medicamentos oncológicos, imunobiológicos ou para doenças raras e crônicas (plano de saúde ou SUS).</span>
                         </div>
                     </button>
 
-                    <button type="button" class="triage-option-btn" data-value="autismo-terapias" data-allow-high-urgency="false">
+                    <button type="button" class="triage-option-btn" data-value="autismo-terapias" data-allow-high-urgency="true">
                         <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/></svg>
                         </div>
                         <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Limitação de terapias para Autismo (TEA)</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Plano limitou método ABA, fonoaudiologia, TO ou psicopedagogia</span>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Limitação de terapias para autismo (TEA)</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Negativas, limitações ou interrupções de tratamentos multidisciplinares (ABA, fonoaudiologia, terapia ocupacional, entre outros).</span>
                         </div>
                     </button>
 
-                    <button type="button" class="triage-option-btn" data-value="erro-medico" data-allow-high-urgency="false">
+                    <button type="button" class="triage-option-btn" data-value="erro-medico" data-allow-high-urgency="true">
                         <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>
                         </div>
                         <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Suspeita de Erro Médico ou Odontológico</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Danos corporais, diagnósticos tardios ou sequelas graves</span>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Erro médico ou odontológico</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Danos corporais, diagnósticos tardios ou incorretos, falhas hospitalares, sequelas graves e óbito.</span>
                         </div>
                     </button>
 
-                    <button type="button" class="triage-option-btn" data-value="reajuste-abusivo" data-allow-high-urgency="false">
+                    <button type="button" class="triage-option-btn" data-value="reajuste-abusivo" data-allow-high-urgency="true">
                         <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
                         </div>
                         <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Aumento abusivo na mensalidade do plano</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Reajuste aos 59 anos, falsos coletivos ou sinistralidade injusta</span>
-                        </div>
-                    </button>
-
-                    <button type="button" class="triage-option-btn" data-value="assessoria-medica" data-allow-high-urgency="false">
-                        <div class="triage-option-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                        </div>
-                        <div>
-                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">Sou Médico/Clínica e busco assessoria</strong>
-                            <span style="font-size: 0.8rem; color: #9CA3AF;">Defesa em sindicância no CRM, TCLE e gestão de risco</span>
+                            <strong class="option-text-main" style="display: block; font-size: 0.95rem;">A mensalidade do meu plano aumentou muito</strong>
+                            <span style="font-size: 0.8rem; color: #9CA3AF;">Reajustes aos 59 anos, planos coletivos, aumentos por sinistralidade e cancelamentos indevidos.</span>
                         </div>
                     </button>
                 </div>
@@ -549,7 +539,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <!-- PASSO 3: Urgência do Caso (Filtrada Dinamicamente) -->
+            <!-- PASSO 3: Urgência do Caso -->
             <div class="triage-step-content" id="triageStep3">
                 <h3 style="color: var(--color-white); font-size: 1.35rem; margin-bottom: 0.5rem; text-align: center;">
                     Qual é o nível de urgência da situação?
@@ -559,7 +549,7 @@ require_once __DIR__ . '/includes/header.php';
                 </p>
 
                 <div class="triage-options-grid triage-urgency-grid">
-                    <!-- Opção 1: ALTÍSSIMA URGÊNCIA (Disponível EXCLUSIVAMENTE para Cirurgias e Medicamentos de Alto Custo) -->
+                    <!-- Opção 1: ALTÍSSIMA URGÊNCIA -->
                     <button type="button" class="triage-option-btn triage-urgency-btn" id="optAltissimaUrgencia" data-value="urgente-imediato">
                         <div class="triage-option-icon" style="color: #EF4444; background: rgba(239, 68, 68, 0.2);">
                             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
@@ -716,10 +706,10 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="about-frame-wrapper">
                     <div class="about-frame-accent"></div>
                     <div class="about-frame">
-                        <img src="/assets/laura_2.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito Médico e da Saúde" class="about-frame-img" width="1500" height="1500" loading="lazy" decoding="async">
+                        <img src="/assets/laura_2.webp" alt="Foto da Dra. Laura Ferreira, advogada especialista em Direito da Saúde" class="about-frame-img" width="1500" height="1500" loading="lazy" decoding="async">
                         <div class="about-frame-caption">
                             <span class="about-caption-name">Dra. Laura Ferreira</span>
-                            <span class="about-caption-oab">Direito Médico & da Saúde • OAB/RJ 252.550</span>
+                            <span class="about-caption-oab">Direito da Saúde • OAB/RJ 252.550</span>
                         </div>
                     </div>
                 </div>
@@ -941,7 +931,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="badge badge-slate section-tag">Avaliações no Google</span>
             <h2>RECONHECIMENTO &amp; CONFIANÇA</h2>
             <p>
-                Conheça a experiência de quem já contou com a atuação jurídica da Dra. Laura Ferreira.
+                O que nossos clientes dizem
             </p>
         </div>
 
@@ -1464,7 +1454,7 @@ require_once __DIR__ . '/includes/header.php';
                         <div>
                             <span class="contact-info-label">Localização & Abrangência</span>
                             <div class="contact-info-val" style="font-size: 0.9rem;">
-                                Rio de Janeiro - RJ • Atendimento Online em todo o Brasil
+                                Rio de Janeiro - RJ • Atendimento on-line em todo o Brasil e no exterior
                             </div>
                         </div>
                     </div>

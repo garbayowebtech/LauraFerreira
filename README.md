@@ -1,8 +1,8 @@
-# Dra. Laura Ferreira | Direito Médico e da Saúde
+# Dra. Laura Ferreira | Direito da Saúde
 
-Website institucional e portal de conteúdo jurídico de alta conversão desenvolvido para a advogada **Dra. Laura Ferreira**, especialista em **Direito Médico e da Saúde** (OAB/RJ).
+Website institucional e portal de conteúdo jurídico de alta conversão desenvolvido para a advogada **Dra. Laura Ferreira**, especialista em **Direito da Saúde** (OAB/RJ).
 
-O projeto é construído com arquitetura **Server-Side Rendering (SSR)** em PHP moderno, priorizando máxima pontuação no Google Core Web Vitals, indexação completa em motores de busca (Googlebot), conformidade estrita com o Provimento 205/2021 da OAB e experiência do usuário (UX) premium para desktop e dispositivos móveis.
+O projeto é construído com arquitetura **Server-Side Rendering (SSR)** em PHP moderno, priorizando máxima pontuação no Google Core Web Vitals, indexação completa em motores de busca (Googlebot), conformidade estrita com as normas éticas da OAB e experiência do usuário (UX) premium para desktop e dispositivos móveis.
 
 ---
 
@@ -99,7 +99,7 @@ Abra seu navegador em [http://127.0.0.1:8088](http://127.0.0.1:8088).
 ---
 
 ## ⚖️ Conformidade Ética OAB
-Website estruturado em estrita conformidade com o **Código de Ética e Disciplina da OAB** e o **Provimento nº 205/2021** do Conselho Federal da OAB (CFOAB), mantendo caráter exclusivamente informativo, educativo e sóbrio.
+Website estruturado em estrita conformidade com o **Código de Ética e Disciplina da OAB**, mantendo caráter exclusivamente informativo, educativo e sóbrio.
 
 ---
 

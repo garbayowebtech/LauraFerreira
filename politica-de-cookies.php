@@ -1,6 +1,6 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Página Oficial: Política de Cookies e Privacidade (LGPD)
  */
 
@@ -171,7 +171,7 @@ require_once __DIR__ . '/includes/header.php';
                     Tratamento de Dados Sensíveis de Saúde
                 </h2>
                 <p>
-                    Em razão da natureza da nossa atuação em <strong>Direito Médico e da Saúde</strong> (ações contra negativas de cirurgias, medicamentos de alto custo pelo SUS, terapias para TEA e erro médico), você pode compartilhar dados sensíveis relativos à saúde, como diagnósticos, prescrições e laudos médicos.
+                    Em razão da natureza da nossa atuação em <strong>Direito da Saúde</strong> (ações contra negativas de cirurgias, medicamentos de alto custo pelo SUS, terapias para TEA e erro médico), você pode compartilhar dados sensíveis relativos à saúde, como diagnósticos, prescrições e laudos médicos.
                 </p>
                 <div style="background: rgba(165, 87, 56, 0.06); border-left: 4px solid var(--color-terracotta); padding: 1.25rem 1.5rem; border-radius: var(--radius-sm); margin: 1.25rem 0;">
                     <strong style="color: var(--color-terracotta); display: block; margin-bottom: 0.25rem;">Garantia de Sigilo Profissional da OAB:</strong>
@@ -254,7 +254,7 @@ require_once __DIR__ . '/includes/header.php';
                         <div><strong>Encarregada pelo Tratamento de Dados (DPO):</strong> Dra. Laura Ferreira</div>
                         <div><strong>E-mail direto para privacidade:</strong> <a href="mailto:lauraferreraadv@gmail.com" style="color: var(--color-terracotta); font-weight: 600; text-decoration: underline;">lauraferreraadv@gmail.com</a></div>
                         <div><strong>WhatsApp do Plantão Jurídico:</strong> <a href="https://wa.me/5521993292332" target="_blank" style="color: #25D366; font-weight: 600;">(21) 99329-2332</a></div>
-                        <div><strong>Sede:</strong> Rio de Janeiro - RJ • Atendimento telepresencial para todo o Brasil</div>
+                        <div><strong>Sede:</strong> Rio de Janeiro - RJ • Atendimento on-line em todo o Brasil e no exterior</div>
                     </div>
                 </div>
             </section>

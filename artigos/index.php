@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Página Geral de Artigos & Conteúdo Educativo
  */
 
 $pageTitle = "Artigos & Orientações Jurídicas | Dra. Laura Ferreira Advocacia";
-$pageDescription = "Artigos educativos sobre Direito Médico e da Saúde: negativas de planos, medicamentos de alto custo, terapias para TEA, reajustes abusivos, liminares e reembolso.";
-$pageKeywords = "artigos direito medico, blog direito da saude, negativa plano de saude, reembolso plano de saude, autismo plano de saude, dra laura ferreira advogada";
+$pageDescription = "Artigos educativos sobre Direito da Saúde: negativas de planos, medicamentos de alto custo, terapias para TEA, reajustes abusivos, liminares e reembolso.";
+$pageKeywords = "artigos direito da saude, blog direito da saude, negativa plano de saude, reembolso plano de saude, autismo plano de saude, dra laura ferreira advogada";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/pagou-pelo-tratamento-reembolso.webp";
 

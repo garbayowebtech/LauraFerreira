@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo: Quando os custos do plano começam a comprometer o tratamento
  */
 
 $pageTitle = "Quando os custos do plano começam a comprometer o tratamento | Dra. Laura Ferreira Advocacia";
 $pageDescription = "Entenda como funcionam as Coparticipações e por que essas cobranças têm sido cada vez mais questionadas judicialmente.";
-$pageKeywords = "coparticipação & custos, direito da saude, plano de saude, advogada direito medico rio de janeiro, dra laura ferreira";
+$pageKeywords = "coparticipação & custos, direito da saude, plano de saude, advogada direito da saude rio de janeiro, dra laura ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/custos-plano-coparticipacao";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/custos-plano-coparticipacao.webp";
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span>3 min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <!-- Imagem de Capa do Artigo -->

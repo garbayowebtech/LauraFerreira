@@ -1,12 +1,12 @@
 <?php
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Artigo: Precisa fazer uma cirurgia urgente, mas seu plano não tem especialista?
  */
 
 $pageTitle = "Precisa fazer uma cirurgia urgente, mas seu plano não tem especialista? | Dra. Laura Ferreira Advocacia";
 $pageDescription = "Entenda quais são os seus direitos como paciente!";
-$pageKeywords = "cirurgias & urgências, direito da saude, plano de saude, advogada direito medico rio de janeiro, dra laura ferreira";
+$pageKeywords = "cirurgias & urgências, direito da saude, plano de saude, advogada direito da saude rio de janeiro, dra laura ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/cirurgia-urgente-sem-especialista";
 $ogImage = "https://lauraferreira.adv.br/assets/artigos/cirurgia-urgente-sem-especialista.webp";
 
@@ -24,7 +24,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde"
+    "jobTitle": "Advogada Especialista em Direito da Saúde"
   },
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span>4 min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <!-- Imagem de Capa do Artigo -->
@@ -126,7 +126,7 @@ Por isso, a orientação jurídica especializada é um fator importante para esc
 </p>
 
 <p><strong>Dra. Laura Ferreira
-Advogada – Direito Médico e da Saúde
+Advogada – Direito da Saúde
 Instagram: @lauraferreiraadv</strong></p>
         </div>
 

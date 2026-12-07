@@ -609,7 +609,7 @@ if ($leadFiles) {
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Quill.js Editor WYSIWYG -->
     <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
@@ -667,7 +667,9 @@ if ($leadFiles) {
         }
 
         .header-title-box h1 {
-            font-family: 'Cinzel', serif;
+            font-family: 'Playfair Display', serif;
+            font-optical-sizing: auto;
+            text-transform: uppercase;
             font-size: 1.05rem;
             margin: 0;
             letter-spacing: 0.05em;
@@ -1694,7 +1696,7 @@ if ($leadFiles) {
             <img src="/assets/logo_3.png" alt="Dra. Laura Ferreira" class="header-logo">
             <div class="header-title-box">
                 <h1>Painel CMS do Blog</h1>
-                <span>Advocacia em Direito Médico e da Saúde</span>
+                <span>Advocacia em Direito da Saúde</span>
             </div>
         </div>
 
@@ -2199,14 +2201,14 @@ if ($leadFiles) {
                             <span>Início</span> &gt; <span>Artigos &amp; Orientações</span>
                         </nav>
 
-                        <h1 id="prevTitle" style="font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 3.5vw, 2.5rem); color: #182434; margin: 1rem 0; line-height: 1.3; font-weight: 700;">Título do Artigo</h1>
+                        <h1 id="prevTitle" style="font-family: 'Playfair Display', serif; font-optical-sizing: auto; text-transform: uppercase; font-size: clamp(1.8rem, 3.5vw, 2.5rem); color: #182434; margin: 1rem 0; line-height: 1.3; font-weight: 700;">Título do Artigo</h1>
 
                         <div style="display: flex; gap: 0.75rem; align-items: center; font-size: 0.88rem; color: #64748B; margin-bottom: 1.5rem; flex-wrap: wrap;">
                             <span>Por <strong>Dra. Laura Ferreira</strong></span>
                             <span>•</span>
                             <span id="prevReadTime" style="color: #B5A188; font-weight: 600;">5 min de leitura</span>
                             <span>•</span>
-                            <span>Direito Médico e da Saúde</span>
+                            <span>Direito da Saúde</span>
                         </div>
 
                         <div id="prevCoverWrapper" style="width: 100%; border-radius: 12px; overflow: hidden; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">

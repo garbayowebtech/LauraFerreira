@@ -1,5 +1,5 @@
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Main Interactive Features, Navigation, FAQ, Animations & Contact Form
  */
 

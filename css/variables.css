@@ -1,5 +1,5 @@
 /* ==============================================================================
-   DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+   DRA. LAURA FERREIRA | DIREITO DA SAÚDE
    Design System Tokens & CSS Variables
    ============================================================================== */
 
@@ -56,7 +56,7 @@
     --color-danger: #EF4444;
 
     /* Tipografia */
-    --font-heading: 'Cinzel', 'Playfair Display', Georgia, serif;
+    --font-heading: 'Playfair Display', Georgia, serif;
     --font-serif: 'Playfair Display', Georgia, serif;
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 

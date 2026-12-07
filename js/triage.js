@@ -1,5 +1,5 @@
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Assistente Interativo de Triagem e Pré-Avaliação de Casos (4 Etapas)
  *
  * Melhorias implementadas:
@@ -90,6 +90,15 @@ function initTriageWizard() {
 
     // Base de Conhecimento Jurídico e Documental por Tipo de Demanda
     const caseKnowledgeBase = {
+        'ajuda-plano-saude': {
+            viabilityBadge: 'Assessoria Consultiva & Administrativa',
+            viabilityText: 'A atuação administrativa junto às operadoras de planos de saúde, hospitais e à ANS permite contestar negativas, protocolar requerimentos formais e buscar a solução célere de solicitações e autorizações antes mesmo de uma eventual medida judicial.',
+            documents: [
+                'Carteirinha do plano de saúde, contrato ou número de registro do plano;',
+                'Pedidos médicos, laudos ou guias referentes à solicitação ou autorização pendente;',
+                'Protocolos de atendimento, e-mails ou comprovantes de contato prévio com a operadora ou hospital.'
+            ]
+        },
         'negativa-cirurgia-exame': {
             viabilityBadge: 'Tutela de Urgência (Liminar)',
             viabilityText: 'A negativa de cobertura para cirurgias, leitos de CTI/UTI, próteses ou exames essenciais pode ser submetida à apreciação do Poder Judiciário com fundamento no Art. 300 do CPC e na Lei 14.454/22. Havendo relatório médico detalhado justificando a urgência do procedimento, avalia-se a viabilidade do pedido de medida liminar.',
@@ -136,13 +145,13 @@ function initTriageWizard() {
                 'Documento de identidade do titular/dependente para comprovação etária.'
             ]
         },
-        'assessoria-medica': {
-            viabilityBadge: 'Compliance Médico & CRM',
-            viabilityText: 'Assessoria jurídica estratégica para médicos e clínicas de saúde focada em prevenção de processos judiciais, auditoria de Termos de Consentimento Informado (TCLE), adequação de prontuários eletrônicos e defesa técnica em sindicâncias perante o CRM/CFM.',
+        'reembolso-despesas': {
+            viabilityBadge: 'Viabilidade de Reembolso',
+            viabilityText: 'A legislação dos planos de saúde e a jurisprudência dominante asseguram o direito ao reembolso integral ou parcial quando o paciente é obrigado a custear tratamentos médicos por recusa injustificada, falta de rede credenciada ou situações de emergência.',
             documents: [
-                'Cópia da notificação ou citação ética do CRM/CFM (se houver procedimento em andamento);',
-                'Prontuário médico, fichas de atendimento e TCLE aplicados no caso concreto;',
-                'Contrato de prestação de serviços ou regimento interno da clínica/hospital.'
+                'Recibos, notas fiscais e comprovantes de pagamento das despesas médicas realizadas;',
+                'Relatório e prescrição médica detalhando a necessidade do tratamento/procedimento;',
+                'Comprovante do pedido de reembolso feito ao plano e eventual negativa formal.'
             ]
         }
     };
@@ -302,46 +311,13 @@ function initTriageWizard() {
     });
 
     // =========================================================================
-    // ETAPA 3: NÍVEL DE URGÊNCIA (CONDICIONAL + AUTO-AVANÇO)
+    // ETAPA 3: NÍVEL DE URGÊNCIA (TODOS OS NÍVEIS DISPONÍVEIS + AUTO-AVANÇO)
     // =========================================================================
     function applyUrgencyVisibility() {
-        const isPreventiveOnly = (caseData.issueType === 'reajuste-abusivo' || caseData.issueType === 'assessoria-medica');
-
-        if (isPreventiveOnly) {
-            // Reajuste abusivo e Assessoria médica: limitar para apenas "Orientação Preventiva / Dúvida Jurídica"
-            if (optAltissimaUrgencia) optAltissimaUrgencia.style.display = 'none';
-            if (optUrgente) optUrgente.style.display = 'none';
-            if (optPreventiva) optPreventiva.style.display = 'flex';
-
-            // Se havia alguma outra urgência selecionada anteriormente, limpa
-            if (caseData.urgency && caseData.urgency !== 'orientacao-geral') {
-                caseData.urgency = '';
-                caseData.urgencyTitle = '';
-                if (optAltissimaUrgencia) optAltissimaUrgencia.classList.remove('selected');
-                if (optUrgente) optUrgente.classList.remove('selected');
-                if (optPreventiva) optPreventiva.classList.remove('selected');
-                if (nextBtn3) nextBtn3.setAttribute('disabled', 'true');
-            }
-        } else {
-            // Demais casos: "Urgente" e "Orientação Preventiva" sempre visíveis
-            if (optUrgente) optUrgente.style.display = 'flex';
-            if (optPreventiva) optPreventiva.style.display = 'flex';
-
-            // "Altíssima Urgência" visível exclusivamente para Cirurgias e Medicamentos de Alto Custo
-            if (optAltissimaUrgencia) {
-                if (caseData.allowHighUrgency) {
-                    optAltissimaUrgencia.style.display = 'flex';
-                } else {
-                    optAltissimaUrgencia.style.display = 'none';
-                    if (caseData.urgency === 'urgente-imediato') {
-                        caseData.urgency = '';
-                        caseData.urgencyTitle = '';
-                        optAltissimaUrgencia.classList.remove('selected');
-                        if (nextBtn3) nextBtn3.setAttribute('disabled', 'true');
-                    }
-                }
-            }
-        }
+        // Todos os níveis de urgência ficam disponíveis para todas as situações
+        if (optAltissimaUrgencia) optAltissimaUrgencia.style.display = 'flex';
+        if (optUrgente) optUrgente.style.display = 'flex';
+        if (optPreventiva) optPreventiva.style.display = 'flex';
     }
 
     const urgencyBtns = step3El.querySelectorAll('.triage-urgency-btn');

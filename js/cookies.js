@@ -1,5 +1,5 @@
 /**
- * DRA. LAURA FERREIRA | DIREITO MÉDICO E DA SAÚDE
+ * DRA. LAURA FERREIRA | DIREITO DA SAÚDE
  * Banner de Consentimento de Cookies & LGPD (Lei 13.709/2018)
  * Adaptado com identidade visual de alta fidelidade e persistência segura.
  */

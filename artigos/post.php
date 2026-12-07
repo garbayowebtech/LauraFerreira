@@ -132,8 +132,8 @@ if (!$post) {
 }
 
 $pageTitle = ($post['titulo'] ?? 'Artigo') . " | Dra. Laura Ferreira";
-$pageDescription = $post['subtitulo'] ?? 'Artigo informativo sobre Direito Médico e da Saúde pela Dra. Laura Ferreira.';
-$pageKeywords = !empty($post['palavras_chave']) ? $post['palavras_chave'] : "direito médico, direito da saúde, plano de saúde, Dra Laura Ferreira";
+$pageDescription = $post['subtitulo'] ?? 'Artigo informativo sobre Direito da Saúde pela Dra. Laura Ferreira.';
+$pageKeywords = !empty($post['palavras_chave']) ? $post['palavras_chave'] : "direito da saúde, plano de saúde, Dra Laura Ferreira";
 $canonicalUrl = "https://lauraferreira.adv.br/artigos/" . urlencode($slug);
 $rawCover = !empty($post['imagem_capa']) ? $post['imagem_capa'] : "/assets/logo_1.png";
 $ogImage = (strpos($rawCover, 'http') === 0) ? $rawCover : ("https://lauraferreira.adv.br" . $rawCover);
@@ -250,7 +250,7 @@ require_once __DIR__ . '/../includes/header.php';
   "author": {
     "@type": "Person",
     "name": "Dra. Laura Ferreira",
-    "jobTitle": "Advogada Especialista em Direito Médico e da Saúde",
+    "jobTitle": "Advogada Especialista em Direito da Saúde",
     "url": "https://lauraferreira.adv.br"
   },
   "publisher": {
@@ -310,7 +310,7 @@ require_once __DIR__ . '/../includes/header.php';
             <span>•</span>
             <span><?= intval($post['tempo_leitura'] ?? 5) ?> min de leitura</span>
             <span>•</span>
-            <span>Direito Médico e da Saúde</span>
+            <span>Direito da Saúde</span>
         </div>
 
         <?php if (!empty($post['imagem_capa'])): ?>
@@ -326,7 +326,7 @@ require_once __DIR__ . '/../includes/header.php';
             
             <p style="margin-top: 2rem;">
                 <strong>Dra. Laura Ferreira</strong><br>
-                Advogada especialista em Direito Médico e Direito da Saúde.<br>
+                Advogada especialista em Direito da Saúde.<br>
                 Instagram e demais canais: <a href="https://www.instagram.com/lauraferreiraadv/" target="_blank" rel="noopener noreferrer" style="color: var(--color-slate-dark); font-weight: 600;">@lauraferreiraadv</a>
             </p>
         </div>
