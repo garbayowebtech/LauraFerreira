@@ -124,10 +124,11 @@
 
 .brand-name {
     font-family: var(--font-heading);
-    font-size: 1.2rem;
-    font-weight: 700;
+    font-size: 1.38rem;
+    font-weight: 400;
+    text-transform: uppercase;
     color: var(--color-slate-dark);
-    letter-spacing: 0.05em;
+    letter-spacing: 0.06em;
     line-height: 1.1;
     white-space: nowrap;
 }
@@ -331,8 +332,10 @@
 .brand--drawer .brand__title {
     color: #FFFFFF;
     font-family: var(--font-heading);
-    font-size: 1.05rem;
-    font-weight: 700;
+    font-size: 1.18rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
     line-height: 1.15;
     display: block;
 }
@@ -450,8 +453,8 @@
 
 .mobile-nav-text strong {
     font-family: var(--font-heading);
-    font-size: 0.95rem;
-    font-weight: 700;
+    font-size: 1rem;
+    font-weight: 400;
     display: block;
     color: var(--color-slate-dark);
     line-height: 1.2;
@@ -606,7 +609,9 @@
 .hero-title {
     color: var(--color-white);
     font-size: clamp(2.46rem, 3.7vw + 0.53rem, 4.05rem);
-    font-weight: 700;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
     line-height: 1.12;
     margin-bottom: var(--spacing-xl);
     max-width: 740px;
@@ -681,7 +686,7 @@
 .stat-number {
     font-family: var(--font-heading);
     font-size: 2rem;
-    font-weight: 700;
+    font-weight: 400;
     color: #CDBEA7;
     line-height: 1.1;
 }
@@ -920,15 +925,15 @@
 }
 
 .area-card-title {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     color: var(--color-slate-dark);
     margin-bottom: 0.85rem;
 }
 
 .area-card-desc {
-    font-size: 0.925rem;
-    color: #4B5563;
-    line-height: 1.6;
+    font-size: 0.98rem;
+    color: #2D333A;
+    line-height: 1.65;
     margin-bottom: 1.25rem;
 }
 
@@ -937,38 +942,39 @@
     margin-bottom: 1.5rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.6rem;
 }
 
 .area-bullet-item {
     display: flex;
     align-items: flex-start;
-    gap: 0.5rem;
-    font-size: 0.85rem;
-    color: #374151;
+    gap: 0.55rem;
+    font-size: 0.92rem;
+    color: #262B31;
+    line-height: 1.5;
 }
 
 .area-bullet-item svg {
     width: 16px;
     height: 16px;
-    color: var(--color-terracotta);
+    color: var(--color-gold-dark);
     flex-shrink: 0;
-    margin-top: 2px;
+    margin-top: 3px;
 }
 
 .area-card-cta {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    font-size: 0.875rem;
+    font-size: 0.9rem;
     font-weight: 700;
-    color: var(--color-terracotta);
-    transition: gap var(--transition-fast);
+    color: var(--color-gold-dark);
+    transition: gap var(--transition-fast), color var(--transition-fast);
 }
 
 .area-card-cta:hover {
     gap: 0.75rem;
-    color: var(--color-terracotta-hover);
+    color: var(--color-gold-dark-hover);
 }
 
 /* --- 6. TRIAGEM INTERATIVA (INSPIRADA NO SCHMIDT-VILLARES-CHATBOT) --- */
@@ -1572,8 +1578,8 @@
 
 .about-caption-name {
     font-family: var(--font-heading);
-    font-size: 1.1rem;
-    font-weight: 700;
+    font-size: 1.15rem;
+    font-weight: 400;
     color: #FFFFFF;
     line-height: 1.2;
 }
@@ -1620,16 +1626,16 @@
 }
 
 .about-pillar-card h4 {
-    font-size: 1rem;
+    font-size: 1.08rem;
     color: var(--color-slate-dark);
     margin-bottom: 0.35rem;
 }
 
 .about-pillar-card p {
-    font-size: 0.85rem;
-    color: #4B5563;
+    font-size: 0.925rem;
+    color: #2D333A;
     margin-bottom: 0;
-    line-height: 1.5;
+    line-height: 1.55;
 }
 
 /* --- LINHA DECORATIVA SVG NA BORDA ESQUERDA (5px DESKTOP / 2.5px MOBILE) --- */
@@ -1752,7 +1758,7 @@
 .step-number {
     font-family: var(--font-heading);
     font-size: 2rem;
-    font-weight: 800;
+    font-weight: 400;
     line-height: 1;
     background: linear-gradient(135deg, var(--color-terracotta) 0%, #CDBEA7 100%);
     -webkit-background-clip: text;
@@ -1767,16 +1773,16 @@
 }
 
 .step-title {
-    font-size: 1.15rem;
-    font-weight: 700;
+    font-size: 1.22rem;
+    font-weight: 400;
     color: var(--color-slate-dark);
     margin-bottom: 0.65rem;
     line-height: 1.35;
 }
 
 .step-desc {
-    font-size: 0.875rem;
-    color: #4B5563;
+    font-size: 0.95rem;
+    color: #2D333A;
     line-height: 1.65;
 }
 
@@ -1891,9 +1897,9 @@
 
 .testimonial-quote {
     font-style: italic;
-    font-size: 0.95rem;
+    font-size: 0.98rem;
     line-height: 1.7;
-    color: #374151;
+    color: #262B31;
     margin-bottom: 1.5rem;
     flex-grow: 1;
 }
@@ -2044,11 +2050,11 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: var(--color-terracotta);
-    background: rgba(181, 161, 136, 0.1);
+    color: var(--color-gold-dark);
+    background: rgba(181, 161, 136, 0.12);
     padding: 0.2rem 0.65rem;
     border-radius: var(--radius-sm);
-    border: 1px solid rgba(181, 161, 136, 0.2);
+    border: 1px solid rgba(181, 161, 136, 0.25);
 }
 
 .faq-question-title {
@@ -2098,8 +2104,8 @@
     overflow: hidden;
     transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
     padding: 0 1.65rem;
-    font-size: 0.95rem;
-    color: #4B5563;
+    font-size: 0.98rem;
+    color: #2D333A;
     line-height: 1.7;
 }
 
@@ -2184,16 +2190,16 @@
 }
 
 .article-card-title {
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     color: var(--color-slate-dark);
     margin-bottom: 0.75rem;
     line-height: 1.35;
 }
 
 .article-card-desc {
-    font-size: 0.875rem;
-    color: #4B5563;
-    line-height: 1.6;
+    font-size: 0.94rem;
+    color: #2D333A;
+    line-height: 1.65;
     margin-bottom: 1.25rem;
     flex-grow: 1;
 }
@@ -2756,8 +2762,8 @@ textarea.form-control {
     }
 
     .brand-name {
-        font-size: 1.08rem;
-        letter-spacing: 0.03em;
+        font-size: 1.2rem;
+        letter-spacing: 0.04em;
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -3044,7 +3050,7 @@ textarea.form-control {
     }
 
     .brand-name {
-        font-size: 0.98rem;
+        font-size: 1.08rem;
     }
 
     .brand-subtitle {
@@ -3100,7 +3106,7 @@ textarea.form-control {
     }
 
     .brand-name {
-        font-size: 0.9rem;
+        font-size: 0.98rem;
     }
 
     .brand-subtitle {
@@ -3324,9 +3330,9 @@ textarea.form-control {
 }
 
 .article-archive-card-desc {
-    font-size: 0.9rem;
-    color: #4B5563;
-    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #2D333A;
+    line-height: 1.65;
     margin-bottom: 1.5rem;
     flex-grow: 1;
 }
@@ -3348,7 +3354,7 @@ textarea.form-control {
 }
 
 .article-breadcrumb a {
-    color: var(--color-terracotta);
+    color: var(--color-gold-dark);
     text-decoration: none;
 }
 
@@ -3675,9 +3681,9 @@ textarea.form-control {
 }
 
 .related-card-desc {
-    font-size: 0.85rem;
-    color: #4B5563;
-    line-height: 1.5;
+    font-size: 0.9rem;
+    color: #2D333A;
+    line-height: 1.55;
     margin-bottom: 1rem;
     display: -webkit-box;
     -webkit-line-clamp: 2;

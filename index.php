@@ -722,7 +722,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <h2>Dra. Laura Ferreira</h2>
                 <div class="about-subtitle-oab">OAB/RJ 252.550</div>
-                <h3 style="font-size: 1.15rem; color: var(--color-terracotta); margin-bottom: 1.25rem;">
+                <h3 style="font-family: var(--font-sans); font-weight: 600; font-size: 1.15rem; color: var(--color-gold-dark); margin-bottom: 1.25rem;">
                     Rigor técnico, compromisso e dedicação à vida.
                 </h3>
 
@@ -913,7 +913,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div>
                         <a href="https://wa.me/5521993292332?text=Ol%C3%A1%2C%20Dra.%20Laura.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20pedido%20de%20liminar." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                            <span>Orientação sobre liminares</span>
+                            <span>Meu caso é urgente</span>
                         </a>
                     </div>
                 </div>
@@ -929,7 +929,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="section-header reveal">
             <span class="badge badge-slate section-tag">Avaliações no Google</span>
-            <h2>RECONHECIMENTO &amp; CONFIANÇA</h2>
+            <h2>Reconhecimento &amp; Confiança</h2>
             <p>
                 O que nossos clientes dizem
             </p>

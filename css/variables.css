@@ -51,13 +51,15 @@
     --color-whatsapp-hover: #1DA851;
     --color-whatsapp-glow: rgba(37, 211, 102, 0.35);
     --color-gold: #B5A188;
+    --color-gold-dark: #856D50;
+    --color-gold-dark-hover: #6B563D;
     --color-success: #10B981;
     --color-warning: #F59E0B;
     --color-danger: #EF4444;
 
     /* Tipografia */
-    --font-heading: 'Playfair Display', Georgia, serif;
-    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-heading: 'DM Serif Display', Georgia, serif;
+    --font-serif: 'DM Serif Display', Georgia, serif;
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
     /* Escalas de Espaçamento */

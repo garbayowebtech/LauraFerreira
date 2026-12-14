@@ -609,7 +609,7 @@ if ($leadFiles) {
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Quill.js Editor WYSIWYG -->
     <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
@@ -667,10 +667,10 @@ if ($leadFiles) {
         }
 
         .header-title-box h1 {
-            font-family: 'Playfair Display', serif;
-            font-optical-sizing: auto;
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-weight: 400;
             text-transform: uppercase;
-            font-size: 1.05rem;
+            font-size: 1.15rem;
             margin: 0;
             letter-spacing: 0.05em;
             color: #F6F5F0;
@@ -2201,7 +2201,7 @@ if ($leadFiles) {
                             <span>Início</span> &gt; <span>Artigos &amp; Orientações</span>
                         </nav>
 
-                        <h1 id="prevTitle" style="font-family: 'Playfair Display', serif; font-optical-sizing: auto; text-transform: uppercase; font-size: clamp(1.8rem, 3.5vw, 2.5rem); color: #182434; margin: 1rem 0; line-height: 1.3; font-weight: 700;">Título do Artigo</h1>
+                        <h1 id="prevTitle" style="font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(1.8rem, 3.5vw, 2.5rem); color: #182434; margin: 1rem 0; line-height: 1.3; font-weight: 400;">Título do Artigo</h1>
 
                         <div style="display: flex; gap: 0.75rem; align-items: center; font-size: 0.88rem; color: #64748B; margin-bottom: 1.5rem; flex-wrap: wrap;">
                             <span>Por <strong>Dra. Laura Ferreira</strong></span>
